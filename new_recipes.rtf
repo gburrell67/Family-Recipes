@@ -1,20 +1,25 @@
 {\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fmodern\fcharset0 Courier;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica-Bold;\f1\fswiss\fcharset0 Helvetica;\f2\fmodern\fcharset0 Courier;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \margl1440\margr1440\vieww12000\viewh15000\viewkind0
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
 
-\f0\fs28\b \cf0 ============================================================\
+\f0\b\fs28 \cf0 ============================================================\
 HOW TO USE THIS FILE  -  Family Recipes Importer\
-============================================================\b0\fs24\
+============================================================
+\f1\b0\fs24 \
 \
 This file is a staging area for new recipes.\
 \
 When ready to import, open Terminal and run:\
 \
-\f1    cd "/Users/garyburrell/Documents/Family Recipes/Family-Recipes-main"\
-   python3 add_recipes.py\f0\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f2 \cf0    cd "/Users/garyburrell/Documents/Family Recipes/Family-Recipes-main"\
+   python3 add_recipes.py
+\f1 \
 \
 The script will:\
   - Parse every recipe below the ADD RECIPES line at the bottom\
@@ -27,14 +32,17 @@ After a successful import, delete the recipes you just added\
 Keep this instructions block - it is automatically ignored by the script.\
 \
 \
-\b ============================================================\
+
+\f0\b ============================================================\
 RECIPE FORMAT\
-============================================================\b0\
+============================================================
+\f1\b0 \
 \
 Copy this template for each recipe. Fields are NOT case-sensitive.\
 Separate multiple recipes with a line of three dashes: ---\
 \
-\f1 Recipe Title Here\
+
+\f2 Recipe Title Here\
 Category: <see list below>\
 Source: <who the recipe is from>\
 \
@@ -43,16 +51,20 @@ Ingredients:\
 \
 Instructions:\
 <free text - as many lines as you need>\
----\f0\
+---
+\f1 \
 \
 \
-\b Multi-section recipes (e.g. crust + filling + topping):\b0\
+
+\f0\b Multi-section recipes (e.g. crust + filling + topping):
+\f1\b0 \
 \
 Use --- Section Name --- lines inside the Ingredients block\
 to create labelled sub-groups. The script renders these as\
 bold subheadings in the ingredient list on the HTML page.\
 \
-\f1 Lemon Bar Cookie Cups\
+
+\f2 Lemon Bar Cookie Cups\
 Category: Cookies\
 Source: Family Recipe\
 \
@@ -73,37 +85,47 @@ Instructions:\
 Preheat oven to 375F. Press dough balls into muffin tin.\
 Bake 8-10 mins, press centres, cool completely.\
 Cook lemon curd ingredients until thick. Fill cups. Top and chill.\
----\f0\
+---
+\f1 \
 \
   IMPORTANT: Use --- Section Name --- (with text between the dashes)\
   inside Ingredients. A plain --- line on its own ends the recipe.\
 \
-\b Available categories:\b0\
+
+\f0\b Available categories:
+\f1\b0 \
   Appetizers, Beverages, Breads, Cakes, Cookies, Desserts,\
   Main Dishes, Muffins, Pies & Tarts, Salads, Squares & Bars,\
   Soups, Sides, Condiments, Breakfast, Snacks\
   (or type any new category - it will be created automatically)\
 \
-\b Source examples:\b0\
+
+\f0\b Source examples:
+\f1\b0 \
   Mum, Grandma, Aunt Edna, Handwritten Note, Printed Cookbook,\
   Magazine Clipping, or any person/source name you like.\
 \
 \
-\b ============================================================\
+
+\f0\b ============================================================\
 GEMINI AI PROMPTS\
-============================================================\b0\
+============================================================
+\f1\b0 \
 \
 Use these prompts at gemini.google.com to convert recipes into the\
 correct format. Copy the prompt, add your content, and paste the\
 result into this file below the ADD RECIPES line.\
 \
 \
-\b PROMPT 1 - Convert a photo of a recipe card or cookbook page:\b0\
+
+\f0\b PROMPT 1 - Convert a photo of a recipe card or cookbook page:
+\f1\b0 \
 \
     Attach your photo to Gemini, then send this message:\
 \
-\f1     I have a photo of a recipe. Please transcribe it into this\
-    exact plain-text format. Return ONLY the formatted recipe\
+
+\f2     I have a photo of a recipe. Please transcribe it into this\
+    exact plain-text format. Put the whole answer inside ONE code block (so line breaks are kept when I copy it), one item per line. Return ONLY the formatted recipe\
     with no extra explanation or commentary:\
 \
     [Recipe Title]\
@@ -121,16 +143,20 @@ result into this file below the ADD RECIPES line.\
 \
     Instructions:\
     [full instructions as written, preserving all steps]\
-    ---\f0\
+    ---
+\f1 \
 \
 \
-\b PROMPT 2 - Convert a recipe from an email or website:\b0\
+
+\f0\b PROMPT 2 - Convert a recipe from an email or website:
+\f1\b0 \
 \
     Copy the recipe text. Then send Gemini this message\
     with the recipe text pasted at the bottom:\
 \
-\f1     Please reformat the following recipe into this exact\
-    plain-text format. Return ONLY the formatted result\
+
+\f2     Please reformat the following recipe into this exact\
+    plain-text format. Put the whole answer inside ONE code block (so line breaks are kept when I copy it), one item per line. Return ONLY the formatted result\
     with no extra explanation or commentary:\
 \
     [Recipe Title]\
@@ -150,17 +176,21 @@ result into this file below the ADD RECIPES line.\
     ---\
 \
     RECIPE TO CONVERT:\
-    [paste recipe text here]\f0\
+    [paste recipe text here]
+\f1 \
 \
 \
-\b PROMPT 3 - Convert handwritten notes or rough text:\b0\
+
+\f0\b PROMPT 3 - Convert handwritten notes or rough text:
+\f1\b0 \
 \
     Type or paste your rough notes into Gemini with this message:\
 \
-\f1     I have rough recipe notes. Please organize them into this\
+
+\f2     I have rough recipe notes. Please organize them into this\
     exact plain-text format. Infer any missing details reasonably\
     (e.g. standard oven temperatures or typical quantities).\
-    Return ONLY the formatted result with no extra commentary:\
+    Put the whole answer inside ONE code block (so line breaks are kept when I copy it), one item per line. Return ONLY the formatted result with no extra commentary:\
 \
     [Recipe Title]\
     Category: [choose the best fit from: Appetizers, Beverages,\
@@ -180,12 +210,16 @@ result into this file below the ADD RECIPES line.\
     ---\
 \
     MY NOTES:\
-    [paste your notes here]\f0\
+    [paste your notes here]
+\f1 \
 \
 \
-\b EXAMPLE - what a correctly formatted recipe looks like:\b0\
+
+\f0\b EXAMPLE - what a correctly formatted recipe looks like:
+\f1\b0 \
 \
-\f1 Chocolate Chip Cookies\
+
+\f2 Chocolate Chip Cookies\
 Category: Cookies\
 Source: Mum\
 \
@@ -208,25 +242,38 @@ Gradually blend in flour mixture. Stir in chocolate chips.\
 Drop rounded tablespoons onto ungreased baking sheets.\
 Bake 9 to 11 minutes or until golden brown.\
 Cool on baking sheets 2 minutes then transfer to wire racks.\
----\f0\
+---
+\f1 \
 \
 \
-\b ============================================================\
+
+\f0\b ============================================================\
 HOW THE PYTHON SCRIPT WORKS  (add_recipes.py)\
-============================================================\b0\
+============================================================
+\f1\b0 \
 \
 The script lives in the same folder as this file:\
-\f1   /Users/garyburrell/Documents/Family Recipes/Family-Recipes-main/add_recipes.py\f0\
+
+\f2   /Users/garyburrell/Documents/Family Recipes/Family-Recipes-main/add_recipes.py
+\f1 \
 \
-\b Run it from Terminal:\b0\
-\f1   cd "/Users/garyburrell/Documents/Family Recipes/Family-Recipes-main"\
-   python3 add_recipes.py\f0\
+
+\f0\b Run it from Terminal:
+\f1\b0 \
+
+\f2   cd "/Users/garyburrell/Documents/Family Recipes/Family-Recipes-main"\
+   python3 add_recipes.py
+\f1 \
 \
   Or point it at a different RTF file:\
-\f1   python3 add_recipes.py ~/Desktop/more_recipes.rtf\f0\
+
+\f2   python3 add_recipes.py ~/Desktop/more_recipes.rtf
+\f1 \
 \
 \
-\b What the script does, step by step:\b0\
+
+\f0\b What the script does, step by step:
+\f1\b0 \
 \
   1. READS this RTF file and strips all RTF formatting codes\
      to get plain text.\
@@ -263,7 +310,9 @@ The script lives in the same folder as this file:\
      skipped, or had errors.\
 \
 \
-\b Files the script reads/writes:\b0\
+
+\f0\b Files the script reads/writes:
+\f1\b0 \
 \
   new_recipes.rtf    <-- this file (input, never modified)\
   recipes.json       <-- master recipe data (updated)\
@@ -271,7 +320,9 @@ The script lives in the same folder as this file:\
   [Title].html       <-- one new HTML file per recipe (created)\
 \
 \
-\b If something goes wrong:\b0\
+
+\f0\b If something goes wrong:
+\f1\b0 \
 \
   - Re-running the script is always safe - it skips duplicates.\
   - recipes.json is the source of truth. If an HTML file looks\
@@ -280,8 +331,74 @@ The script lives in the same folder as this file:\
   - The original backup is saved in: original_backup.zip\
 \
 \
-\b ============================================================\
+
+\f0\b ============================================================\
 ADD YOUR NEW RECIPES BELOW THIS LINE\
-============================================================\b0\
+============================================================
+\f1\b0 \
 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \expnd0\expndtw0\kerning0
+Gyu Dare Dipping Sauce and Marinade Category: Condiments Source: Family Recipe\
+Ingredients: 3/4 cup soy sauce 1/2 cup sake 1/2 cup mirin 1/4 cup rice vinegar\
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f0\b\fs36 \cf0 Instructions: Add the soy sauce, sake, mirin, and rice vinegar to a saucepan and bring it to a boil over medium heat.\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf0 Boil for 1 minute, remove from the heat, and let the liquid cool to room temperature. Before using, refrigerate for at least 12 hours, or overnight, to give the flavors time to mingle. Gyu dare can keep in the refrigerator for up to 1 month.\
+\
+\
+\
+---\
+\
+Gary's LMNT-like Electrolyte Mix\
+Category: Beverages\
+Source: Gary\
+\
+Ingredients:\
+45.0 grams Sodium Chloride (Plain Salt)\
+45.0 grams Nu-Salt (Potassium Chloride)\
+13.5 grams Magnesium Malate (Fine Powder)\
+7.2 grams Monk Fruit Extract Powder (Pure 100%)\
+144.0 grams True Lemon Bulk Powder\
+144.0 grams True Lime Bulk Powder\
+45.0 grams Citric Acid\
+\
+Instructions:\
+Combine all ingredients in a large, clean, dry container and whisk or shake vigorously until the powders are completely uniform.\
+Store tightly sealed in an airtight jar with a silica gel packet to prevent moisture clumping.\
+Total batch weight: 443.7 grams.\
+Single serving dosage: 4.93 grams per serving.\
+---\
+\
+\
+---\
+\
+Quick and Easy Chili\
+Category: Main Dishes\
+Source: Gary\
+\
+Ingredients:\
+1 lb ground beef\
+2 yellow onions, chopped (1 1/2 cups)\
+1-2 large green bell pepper, chopped (1 1/2 cups)\
+3 tablespoons mild chili powder\
+1 tablespoon dried oregano\
+2 teaspoons ground cumin\
+4 cloves garlic, minced\
+2 15-oz. cans pinto beans, rinsed and drained\
+1 15-oz. can kidney beans, rinsed and drained\
+3 14-oz. cans diced tomatoes, undrained\
+2 cups beef stock\
+Sea salt, to taste\
+Freshly ground black pepper, to taste\
+\
+Instructions:\
+Brown and drain ground beef; set aside, leaving the pot for the next step.\
+In a Dutch oven cook onions and bell peppers over medium 5 minutes or until softened, stirring occasionally and adding water, 1 to 2 Tbsp. at a time, as needed to prevent sticking.\
+Stir in chili powder, oregano, cumin, and garlic; cook 1 minute.\
+Add browned beef, beans, tomatoes, and beef stock. Bring just to boiling over medium-high; reduce heat. Simmer, partially covered, 20 minutes or until tomatoes start to break down and mixture is slightly thick.\
+Season with salt and pepper to taste.\
+---\
 }

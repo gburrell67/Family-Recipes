@@ -39,13 +39,16 @@ window.__RECIPES_FALLBACK__ = [
       "5 cups Sugar",
       "1 1/2 cups Raisins",
       "1 1/2 tsp. Salt",
-      "Juice of 2 Lemons and 2 Oranges",
+      "Juice of 2 Lemons",
+      "Juice of 2 Oranges",
       "1 Tbsp. Mace",
-      "2 Tbsp. each Cinnamon, Cloves, Allspice",
+      "2 Tbsp. Cinnamon",
+      "2 Tbsp. Cloves",
+      "2 Tbsp. Allspice",
       "2 Nutmeg (grated)"
     ],
     "instructions": "Grind cooked meat. Put apples through meat grinder. Combine with uncooked suet, apple juice, vinegar, citron, molasses, sugar, raisins, salt, citrus juices, and ground spices.\n\nCook mixture slowly until apples and suet are completely transparent, stirring frequently while cooking. Add a little water if needed.\n\nSeal in 16 oz jars for holiday mincemeat pies.",
-    "snippet": "1 lb. Seedless Raisins, 1/2 can Apple Juice, 1/2 cup Vinegar, Brown Sugar to taste, and 15 more ingredients..."
+    "snippet": "1 lb. Seedless Raisins, 1/2 can Apple Juice, 1/2 cup Vinegar, Brown Sugar to taste, and 18 more ingredients..."
   },
   {
     "id": "banana-chocolate-chip-muffins",
@@ -608,13 +611,13 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Mixed Peel",
       "1 1/2 cups Mixed Fruit",
       "2 2/3 cup Flour",
-      "1 1/2 tsp Baking Powder",
+      "1 1/2 tsp. Baking Powder",
       "3/4 tsp. Salt",
-      "1 1/2 tsp Cinnamon",
+      "1 1/2 tsp. Cinnamon",
       "1/2 tsp. Ginger",
       "1/4 tsp. Cloves",
       "1 cup Butter",
-      "1 1/4 cup B. Sugar",
+      "1 1/4 cups Brown Sugar",
       "6 Eggs",
       "1/4 cup Molasses",
       "1/3 cup Strong Coffee"
@@ -671,6 +674,7 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "--- Cake ---",
       "1/2 cup Butter",
       "1 cup White Sugar",
       "1 cup Brown Sugar",
@@ -681,10 +685,19 @@ window.__RECIPES_FALLBACK__ = [
       "1 cup Milk",
       "1 cup chopped Walnuts",
       "2 tsp. Vanilla",
-      "1/2 tsp. Salt"
+      "1/2 tsp. Salt",
+      "--- Icing ---",
+      "1 1/2 oz. Chocolate",
+      "1/4 cup Butter",
+      "Pinch of Salt",
+      "1 Egg",
+      "1 tsp. Vanilla",
+      "1 tsp. Lemon Juice",
+      "1 1/3 cups Icing Sugar",
+      "Chopped Nuts (for sprinkling)"
     ],
-    "instructions": "Combine ingredients as with any ordinary butter cake recipe. Bake in square cake pan 300 for 45 mins. Cool.\n\nIcing: 1 1/2 oz. chocolate and 1/4 cup of butter melted together. Pinch of salt, 1 egg, 1 tsp vanilla, 1 tsp lemon juice, 1 1/3 cup icing sugar. After icing sprinkle with chopped nuts. Let cake stand 24 hours before cutting!!",
-    "snippet": "1/2 cup Butter, 1 cup White Sugar, 1 cup Brown Sugar, 2 Eggs, and 7 more ingredients..."
+    "instructions": "Combine ingredients as with any ordinary butter cake recipe. Bake in square cake pan at 300°F for 45 mins. Cool.\n\nIcing: Melt 1 1/2 oz. chocolate and 1/4 cup butter together with a pinch of salt. Beat in egg, vanilla, lemon juice, and icing sugar. Spread over cooled cake and sprinkle with chopped nuts. Let cake stand 24 hours before cutting!!",
+    "snippet": "1/2 cup Butter, 1 cup White Sugar, 1 cup Brown Sugar, 2 Eggs, and 15 more ingredients..."
   },
   {
     "id": "five-flavor-cake",
@@ -786,14 +799,15 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Butter",
       "2 Eggs",
       "1 cup White Sugar",
+      "1/2 cup Milk",
       "1 cup All Purpose Flour",
       "1 cup Cake Flour",
       "2 tsp. Baking Powder",
       "1 tsp. Vanilla",
       "Salt"
     ],
-    "instructions": "Preheat oven to 350°F. Grease and flour a loaf or tube pan.\n\nCream butter and sugar until light and fluffy. Beat in eggs one at a time, then vanilla. Stir together all purpose flour, cake flour, baking powder and salt and blend into the creamed mixture. Fold in chopped gumdrops that have been tossed in a little flour so they do not sink.\n\nSpoon batter into pan. Bake 350 50-60 mins, until a toothpick comes out clean. Cool in pan 10 minutes before turning out.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "1/2 cup Butter, 2 Eggs, 1 cup White Sugar, 1 cup All Purpose Flour, and 4 more ingredients..."
+    "instructions": "Preheat oven to 350°F. Grease and flour a loaf or tube pan.\n\nCream butter and sugar until light and fluffy. Beat in eggs one at a time, then vanilla. Stir together all purpose flour, cake flour, baking powder and salt; add to creamed mixture alternately with milk. Fold in chopped gumdrops that have been tossed in a little flour so they do not sink.\n\nSpoon batter into pan. Bake 350 50-60 mins, until a toothpick comes out clean. Cool in pan 10 minutes before turning out.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "snippet": "1/2 cup Butter, 2 Eggs, 1 cup White Sugar, 1/2 cup Milk, and 5 more ingredients..."
   },
   {
     "id": "gyu-dare-dipping-sauce-and-marinade",
@@ -943,18 +957,20 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Pies & Tarts",
     "source": "Mum",
     "ingredients": [
-      "2 cups Apple Juice",
-      "1 cup White Sugar",
-      "2 tsp. Cream of Tartar",
-      "1/4 tsp. Cinnamon",
-      "22 Ritz Crackers",
+      "--- Crust & Filling ---",
       "1 Unbaked 9-inch Pie Shell",
-      "Topping: 1/3 cup Butter",
-      "Topping: 1/3 cup Sugar",
-      "Topping: 3/4 cup Flour"
+      "2 cups Water",
+      "1 1/2 cups Sugar",
+      "1 1/2 tsp. Cream of Tartar",
+      "25 Ritz Crackers (coarsely broken)",
+      "1/2 tsp. Cinnamon",
+      "--- Topping ---",
+      "1/3 cup Butter",
+      "1/3 cup Sugar",
+      "3/4 cup Flour"
     ],
     "instructions": "Combine apple juice, sugar, cream of tartar, and cinnamon in a saucepan. Stir and bring to a rolling boil.\n\nDrop in Ritz crackers one by one. Do not stir! Boil gently for 2 minutes.\n\nPour cracker and syrup mixture carefully into unbaked pie shell.\n\nCombine topping ingredients (butter, sugar, flour) with a fork until crumbly; sprinkle evenly over pie.\n\nBake at 450°F for 10-15 minutes or until pastry is golden brown and cooked through.",
-    "snippet": "2 cups Apple Juice, 1 cup White Sugar, 2 tsp. Cream of Tartar, 1/4 tsp. Cinnamon, and 5 more ingredients..."
+    "snippet": "1 Unbaked 9-inch Pie Shell, 2 cups Water, 1 1/2 cups Sugar, 1 1/2 tsp. Cream of Tartar, and 5 more ingredients..."
   },
   {
     "id": "monster-cookies",
@@ -1108,21 +1124,23 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Breads",
     "source": "Mum",
     "ingredients": [
+      "--- Dough ---",
       "1 Envelope of Yeast (1 tbsp)",
       "1/4 cup Warm Water",
-      "1/4 cup Sugar",
+      "1 cup Sour Cream",
+      "1/3 cup Sugar",
       "1 tsp. Salt",
       "2 Eggs",
-      "1/2 cup Sour Cream",
       "6 Tbsp. Butter",
       "3 1/2 cups Flour",
-      "Glaze: 3/4 cup Sugar",
-      "Glaze: 1/2 cup Sour Cream",
-      "Glaze: 2 Tbsp. Orange Rind",
-      "Glaze: 1/2 cup Butter"
+      "--- Glaze ---",
+      "3/4 cup Sugar",
+      "1/2 cup Sour Cream",
+      "2 Tbsp. Orange Rind",
+      "1/2 cup Butter"
     ],
     "instructions": "Soak yeast in 1/4 cup warm water. Add sugar, salt, eggs, sour cream, butter and one cup of flour. Add remaining flour until dough is smooth and not sticky. Allow to rise in a warm place until double in bulk. Divide dough in half. Roll into about 10\" circle. Cut in 12 pie shaped pieces. Place in 9x13\" greased pan. Allow to rise again. Bake 350 20 mins. cover with glaze which has been cooked until thick.",
-    "snippet": "1 Envelope of Yeast, 1/4 cup Warm Water, 1/4 cup Sugar, 1 tsp. Salt, and 8 more ingredients..."
+    "snippet": "1 Envelope of Yeast, 1/4 cup Warm Water, 1 cup Sour Cream, 1/3 cup Sugar, and 8 more ingredients..."
   },
   {
     "id": "orange-squares",
@@ -1131,20 +1149,27 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Squares & Bars",
     "source": "Mum",
     "ingredients": [
+      "--- Base & Topping ---",
       "3/4 cup Sugar",
       "2 cups Flour",
-      "1 tsp Baking Powder",
+      "1 tsp. Baking Powder",
       "1/2 tsp. Salt",
       "2 cups Fine Coconut",
       "1 cup Butter",
-      "Filling: 1 cup White Sugar",
-      "Filling: 2 Tbsp. Corn Starch",
-      "Filling: Juice and Rind of One Orange",
-      "Filling: 1 cup of Hot Water",
-      "Filling: 1 Tbsp. Butter"
+      "--- Orange Filling ---",
+      "1 cup White Sugar",
+      "2 Tbsp. Corn Starch",
+      "Juice and Rind of One Orange",
+      "1 cup of Hot Water",
+      "1 Tbsp. Butter",
+      "--- Alternate Rhubarb Filling ---",
+      "3 cups Rhubarb",
+      "1/4 cup Water",
+      "1 cup White Sugar",
+      "2 Tbsp. Corn Starch"
     ],
-    "instructions": "Cook orange juice, water, sugar and corn starch until thick. Add butter. Mix sugar, flour, baking powder, salt, coconut and butter together. Place half the mixture in 9x11 pan. Cover with filling. Then the rest of the mixture. Bake 30 mins 375.",
-    "snippet": "3/4 cup Sugar, 2 cups Flour, 1 tsp Baking Powder, 1/2 tsp. Salt, and 7 more ingredients..."
+    "instructions": "Orange Filling: Cook orange juice, water, sugar and corn starch until thick. Add butter.\n\nAlternate Rhubarb Filling: Combine rhubarb, water, sugar, and corn starch in a saucepan. Heat on stove, stirring, until rhubarb is soft and mixture has thickened.\n\nAssembly: Mix sugar, flour, baking powder, salt, coconut and butter together. Place half the mixture in a 9x11 pan. Cover with desired filling (orange or rhubarb). Top with the rest of the crumb mixture. Bake at 375°F for 30 minutes.",
+    "snippet": "3/4 cup Sugar, 2 cups Flour, 1 tsp. Baking Powder, 1/2 tsp. Salt, and 11 more ingredients..."
   },
   {
     "id": "pavlova",
@@ -1239,12 +1264,14 @@ window.__RECIPES_FALLBACK__ = [
       "2 tsp. Baking Soda",
       "2 tsp Salt",
       "1 tsp Baking Powder",
-      "1 tsp. each of Cinnamon, Nutmeg and Allspice",
+      "1 tsp. Cinnamon",
+      "1 tsp. Nutmeg",
+      "1 tsp. Allspice",
       "1/2 tsp. Cloves",
       "2/3 cup Water"
     ],
     "instructions": "Preheat oven to 350°F. Grease two loaf pans.\n\nBeat sugar, oil, pumpkin and eggs together. Mix in water. Sift flour, baking soda, salt, baking powder and spices and stir into the pumpkin mixture just until combined.\n\nDivide batter between pans. Bake 350 for 45 mins, until a toothpick comes out clean. Makes 2 Loaves.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "3 Cups Sugar, 1 Cup Vegetable Oil, 1 Can, 4 eggs, and 7 more ingredients..."
+    "snippet": "3 Cups Sugar, 1 Cup Vegetable Oil, 1 Can, 4 eggs, and 9 more ingredients..."
   },
   {
     "id": "pumpkin-or-squash-pie",
@@ -1329,20 +1356,22 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Desserts",
     "source": "Mum",
     "ingredients": [
-      "6 cups fresh Rhubarb (chopped)",
-      "1 cup White Sugar",
-      "1 pkg. Strawberry Jello",
-      "1 pkg. Mini Marshmallows",
-      "Topping: 1/2 cup White Sugar",
-      "Topping: 1/4 cup Shortening",
-      "Topping: 1/2 cup Milk",
-      "Topping: 1 Egg",
-      "Topping: 3/4 cup Flour",
-      "Topping: 1 1/2 tsp. Baking Powder",
-      "Topping: 1/2 tsp. Salt"
+      "--- Base ---",
+      "4 cups diced Rhubarb",
+      "1 cup Sugar",
+      "1 pkg. Strawberry Jell-O",
+      "3 cups mini Marshmallows",
+      "--- Topping ---",
+      "1/2 cup White Sugar",
+      "1/4 cup Shortening",
+      "1/2 cup Milk",
+      "1 Egg",
+      "3/4 cup Flour",
+      "1 1/2 tsp. Baking Powder",
+      "1/2 tsp. Salt"
     ],
     "instructions": "Spread chopped rhubarb evenly in a 9x13-inch baking pan. Sprinkle 1 cup white sugar over the rhubarb, followed by the dry strawberry jello powder, then cover evenly with mini marshmallows.\n\nPrepare topping: cream sugar and shortening, beat in egg and milk, then fold in flour, baking powder, and salt. Spoon batter evenly over marshmallow layer.\n\nBake at 300°F for 50 minutes until golden and bubbling.",
-    "snippet": "6 cups fresh Rhubarb, 1 cup White Sugar, 1 pkg. Strawberry Jello, 1 pkg. Mini Marshmallows, and 7 more ingredients..."
+    "snippet": "4 cups diced Rhubarb, 1 cup Sugar, 1 pkg. Strawberry Jell-O, 3 cups mini Marshmallows, and 7 more ingredients..."
   },
   {
     "id": "rhubarb-sour-cream-pie",
@@ -1351,17 +1380,19 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Pies & Tarts",
     "source": "Mum",
     "ingredients": [
-      "Filling: 4 cups chopped Rhubarb",
-      "Filling: 1 Egg",
-      "Filling: 1 1/2 cups Granulated Sugar",
-      "Filling: 1 cup Sour Cream",
-      "Filling: 1/3 cup Flour",
-      "Topping: 1/2 cup Flour",
-      "Topping: 1/2 cup Brown Sugar",
-      "Topping: 1/4 cup Butter (melted)"
+      "--- Filling ---",
+      "4 cups chopped Rhubarb",
+      "1 Egg",
+      "1 1/2 cups Granulated Sugar",
+      "1 cup Sour Cream",
+      "1/3 cup Flour",
+      "--- Topping ---",
+      "1/2 cup Flour",
+      "1/2 cup Brown Sugar",
+      "1/4 cup Butter (melted)"
     ],
     "instructions": "Arrange rhubarb evenly in unbaked pie shell. In bowl whisk together egg, sugar, sour cream and flour until smooth. Pour over fruit.\n\nTopping: in small bowl mix together flour and sugar. Drizzle in butter and mix until crumbly. Sprinkle over filling. Bake 450 for 15 mins then 350 for about 40 mins.",
-    "snippet": "Filling: 4 cups chopped Rhubarb, Filling: 1 Egg, Filling: 1 1/2 cups Granulated Sugar, Filling: 1 cup Sour Cream, and 4 more ingredients..."
+    "snippet": "4 cups chopped Rhubarb, 1 Egg, 1 1/2 cups Granulated Sugar, 1 cup Sour Cream, and 4 more ingredients..."
   },
   {
     "id": "rhubarb-walnut-muffins",
@@ -1493,7 +1524,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Brown Sugar",
       "1/2 cup White Sugar",
       "1 Egg",
-      "1/2 tsp Vanilla",
+      "1/2 tsp. Vanilla",
       "2 Tbsp. Milk",
       "1 cup Flour",
       "1 tsp. Soda",
@@ -1561,7 +1592,9 @@ window.__RECIPES_FALLBACK__ = [
       "1 1/4 cup Sugar",
       "1 tsp. Salt",
       "1 tsp. Cinnamon",
-      "1/2 tsp. Each of Cloves, Nutmeg, Allspice",
+      "1/2 tsp. Cloves",
+      "1/2 tsp. Nutmeg",
+      "1/2 tsp. Allspice",
       "1/3 cup Molasses",
       "2/3 cup Milk",
       "2 1/2 tsp Baking Powder",
@@ -1570,7 +1603,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Milk"
     ],
     "instructions": "Preheat oven to 375°F. Grease two layer pans or a 9 x 13 pan.\n\nStir together flour, sugar, salt, cinnamon, cloves, nutmeg, allspice, baking powder and baking soda. Beat eggs with molasses and milk and stir into the dry ingredients until smooth.\n\nCook as two layers or in a 9 x 13 pan bake 375 for 35 mins.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "2 1/2 cup Flour, 1 1/4 cup Sugar, 1 tsp. Salt, 1 tsp. Cinnamon, and 7 more ingredients..."
+    "snippet": "2 1/2 cup Flour, 1 1/4 cup Sugar, 1 tsp. Salt, 1 tsp. Cinnamon, and 9 more ingredients..."
   },
   {
     "id": "sweet-and-sour-meatballs",

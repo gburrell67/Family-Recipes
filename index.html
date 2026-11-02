@@ -185,9 +185,11 @@
         } else if (sortVal === 'category') {
           return a.category.localeCompare(b.category) || a.title.localeCompare(b.title);
         } else if (sortVal === 'ingredients-asc') {
-          return (a.ingredients?.length || 0) - (b.ingredients?.length || 0);
+          const getCount = r => (r.ingredients ? r.ingredients.filter(i => !/^-{2,3}.+-{2,3}$/.test(i.trim())).length : 0);
+          return getCount(a) - getCount(b);
         } else if (sortVal === 'ingredients-desc') {
-          return (b.ingredients?.length || 0) - (a.ingredients?.length || 0);
+          const getCount = r => (r.ingredients ? r.ingredients.filter(i => !/^-{2,3}.+-{2,3}$/.test(i.trim())).length : 0);
+          return getCount(b) - getCount(a);
         }
         return 0;
       });
@@ -226,9 +228,10 @@
       }
 
       gridEl.innerHTML = filtered.map(recipe => {
-        const count = recipe.ingredients ? recipe.ingredients.length : 0;
+        const realIngredients = recipe.ingredients ? recipe.ingredients.filter(i => !/^-{2,3}.+-{2,3}$/.test(i.trim())) : [];
+        const count = realIngredients.length;
         const countLabel = count === 1 ? '1 ingredient' : `${count} ingredients`;
-        const snippetText = recipe.snippet || (recipe.ingredients ? recipe.ingredients.slice(0, 3).join(', ') : '');
+        const snippetText = recipe.snippet || realIngredients.slice(0, 3).join(', ');
 
         return `
           <a href="${encodeURI(recipe.filename)}" class="recipe-card-item">

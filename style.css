@@ -229,6 +229,52 @@ ul.ingredients-list li:hover, ul li:hover {
   border-left-color: var(--accent);
 }
 
+/* Section Subheadings in Ingredients List */
+ul.ingredients-list li.ingredient-section-header,
+ul.ingredients-list li.ingredient-header,
+ul li.ingredient-section-header,
+ul li.ingredient-header {
+  position: relative;
+  list-style: none !important;
+  background: none !important;
+  border: none !important;
+  border-left: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 16px 0 6px 0 !important;
+  margin-top: 10px !important;
+  margin-bottom: 4px !important;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700 !important;
+  color: var(--accent);
+  letter-spacing: 0.3px;
+}
+
+ul.ingredients-list li.ingredient-section-header:first-child,
+ul.ingredients-list li.ingredient-header:first-child,
+ul li.ingredient-section-header:first-child,
+ul li.ingredient-header:first-child {
+  padding-top: 2px !important;
+  margin-top: 0 !important;
+}
+
+ul.ingredients-list li.ingredient-section-header::before,
+ul.ingredients-list li.ingredient-header::before,
+ul li.ingredient-section-header::before,
+ul li.ingredient-header::before {
+  display: none !important;
+  content: none !important;
+}
+
+ul.ingredients-list li.ingredient-section-header:hover,
+ul.ingredients-list li.ingredient-header:hover,
+ul li.ingredient-section-header:hover,
+ul li.ingredient-header:hover {
+  background: none !important;
+  border-left-color: transparent !important;
+}
+
 /* Instructions & Notes Callout */
 .instructions {
   background: var(--bg-warm-tint);
@@ -745,6 +791,25 @@ ul.ingredients-list li:hover, ul li:hover {
   
   ul.ingredients-list li::before, ul li::before {
     background-color: #000;
+  }
+  
+  ul.ingredients-list li.ingredient-section-header,
+  ul.ingredients-list li.ingredient-header,
+  ul li.ingredient-section-header,
+  ul li.ingredient-header {
+    background: none !important;
+    border: none !important;
+    padding: 10pt 0 4pt 0 !important;
+    font-size: 12pt;
+    font-weight: bold;
+    color: #000;
+  }
+  
+  ul.ingredients-list li.ingredient-section-header::before,
+  ul.ingredients-list li.ingredient-header::before,
+  ul li.ingredient-section-header::before,
+  ul li.ingredient-header::before {
+    display: none !important;
   }
   
   .instructions {
