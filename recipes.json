@@ -164,6 +164,8 @@
       "2 cups Milk",
       "3 Egg Yolks",
       "1 tsp. Vanilla",
+      "1 Baked Pie Shell",
+      "2-3 ripe Bananas (sliced)",
       "--- Meringue ---",
       "3 Egg Whites",
       "3 Tbsp. Water",
@@ -171,7 +173,7 @@
       "Dash of Salt"
     ],
     "instructions": "Mix sugar, corn starch and salt together in a saucepan. Add milk. Cook over medium heat until it begins to thicken. Add egg yolks, beating well. Cook until thick. Add vanilla. Cool.\n\nPlace 1/3 of filling in baked pie shell. Add layer of bananas. Repeat, finishing with filling. Cover with meringue. Bake 425 until meringue is golden brown.\n\nMicrowave Method (from handwritten note): Microwave milk, sugar, corn starch, and salt on Medium for approx. 3 minutes, 3 times, until thick, adding the egg yolks after the first couple of heatings. Stir in vanilla and sliced bananas after cooking.",
-    "snippet": "3/4 cup Sugar, 3 Tbsp. Corn Starch, 1/2 tsp. Salt, 2 cups Milk, and 6 more ingredients..."
+    "snippet": "3/4 cup Sugar, 3 Tbsp. Corn Starch, 1/2 tsp. Salt, 2 cups Milk, and 8 more ingredients..."
   },
   {
     "id": "banana-doughnuts",
@@ -233,7 +235,7 @@
       "2 tsp. Worcestershire Sauce",
       "4 Pork Chops"
     ],
-    "instructions": "Saute onion with salt and pepper in a saucepan until onion is tender. Add water, vinegar, lemon juice, brown sugar, dry mustard, ketchup and Worcestershire sauce. Bring to a boil. Remove from heat. Place pork chops in a baking dish. Pour half the sauce over the pork chops. Bake uncovered at 350 for 30 mins. turn and bake 20-30 mins. longer.",
+    "instructions": "Sauté onion with salt and pepper in a saucepan until onion is tender. Add water, vinegar, lemon juice, brown sugar, dry mustard, ketchup, and Worcestershire sauce. Bring to a boil, then remove from heat.\n\nPlace pork chops in a baking dish and pour half the sauce over the pork chops (save the remaining half of the sauce for serving). Bake uncovered at 350°F for 30 minutes; turn pork chops and bake 20-30 minutes longer until cooked through.\n\nServe the saved remaining sauce over the baked pork chops.",
     "snippet": "1 medium Onion chopped, 1/2 cup Water, 1/4 cup Vinegar, 1 Tbsp. Lemon Juice, and 7 more ingredients..."
   },
   {
@@ -434,12 +436,12 @@
     "ingredients": [
       "2 cups flour",
       "4 tsp baking powder",
-      "Salt",
+      "1/2 to 1 tsp. Salt",
       "4 tbsp shortening",
       "1 cup milk"
     ],
     "instructions": "Blend flour, baking powder, salt, and shortening well.\nAdd milk and stir to combine.\nBake at 400F for 8-10 mins.",
-    "snippet": "2 cups flour, 4 tsp baking powder, Salt, 4 tbsp shortening, and 1 more ingredient..."
+    "snippet": "2 cups flour, 4 tsp baking powder, 1/2 to 1 tsp. Salt, 4 tbsp shortening, and 1 more ingredient..."
   },
   {
     "id": "cape-breton-oatcakes",
@@ -577,17 +579,19 @@
     "category": "Salads",
     "source": "Patti",
     "ingredients": [
+      "--- Salad ---",
       "1 bunch Nappa / Chinese Cabbage (chopped)",
       "1 bunch Green Onions (chopped)",
       "1 pkg. Mr. Noodle (crushed, no seasoning)",
-      "1/2 pkg. sliced Almonds (toasted)",
-      "Dressing: 1/2 cup Oil",
-      "Dressing: 2 Tbsp. Sugar",
-      "Dressing: 2 Tbsp. Soya Sauce",
-      "Dressing: 2 Tbsp. Vinegar"
+      "1/2 pkg. Sliced Almonds (toasted)",
+      "--- Dressing ---",
+      "1/2 cup Oil",
+      "2 Tbsp. Sugar",
+      "2 Tbsp. Soya Sauce",
+      "2 Tbsp. Vinegar"
     ],
     "instructions": "Chop cabbage and green onions. Toast sliced almonds in a dry pan until fragrant.\n\nWhisk dressing ingredients (oil, sugar, soya sauce, and vinegar) until sugar dissolves.\n\nKeep cabbage mixture, crunchy noodles/almonds, and dressing in separate containers until ready to serve.\n\nToss all 3 parts together right before eating so noodles stay crisp.",
-    "snippet": "1 bunch Nappa / Chinese Cabbage, 1 bunch Green Onions, 1 pkg. Mr. Noodle, 1/2 pkg. sliced Almonds, and 4 more ingredients..."
+    "snippet": "1 bunch Nappa / Chinese Cabbage, 1 bunch Green Onions, 1 pkg. Mr. Noodle, 1/2 pkg. Sliced Almonds, and 4 more ingredients..."
   },
   {
     "id": "chocolate-snowballs",
@@ -744,14 +748,13 @@
       "1 Tbsp. Baking Powder",
       "1 Tub (250 g.) Spreadable Cream Cheese",
       "1/2 cup Milk",
-      "You May Add 1/2 cup of grated Cheddar Cheese",
+      "--- Optional Add-Ins ---",
+      "1/2 cup Grated Cheddar Cheese",
       "Orange or Lemon Zest",
-      "Dried Cranberries",
-      "Raisins",
-      "Or Chocolate Chips"
+      "Dried Cranberries, Raisins, or Chocolate Chips"
     ],
-    "instructions": "Mix flour and baking powder. Cut in cream cheese to form a crumbly mixture. Stir in milk and desired add-ins. Pat dough to 3/4 thick on a floured board. Cut biscuits. Bake 425 12-15 mins.",
-    "snippet": "2 cups Flour, 1 Tbsp. Baking Powder, 1 Tub, 1/2 cup Milk, and 5 more ingredients..."
+    "instructions": "Mix flour and baking powder. Cut in cream cheese to form a crumbly mixture. Stir in milk and desired add-ins. Pat dough to 3/4 inch thick on a floured board. Cut biscuits. Bake at 425°F for 12-15 minutes.",
+    "snippet": "2 cups Flour, 1 Tbsp. Baking Powder, 1 Tub, 1/2 cup Milk, and 3 more ingredients..."
   },
   {
     "id": "cream-cheese-brownies",
@@ -760,21 +763,23 @@
     "category": "Squares & Bars",
     "source": "Mum",
     "ingredients": [
-      "1 pkg. 4 oz.Cream Cheese",
+      "--- Cheese Layer ---",
+      "1 pkg. (4 oz.) Cream Cheese",
       "1 Egg",
       "1/2 cup Sugar",
       "2 Tbsp. Flour",
-      "1/2 cup Maraschino Cherries--drained and cut up",
+      "1/2 cup Maraschino Cherries (drained and cut up)",
+      "--- Brownie Layer ---",
       "2 Eggs",
-      "1 cup of sugar",
-      "3/4 cup All Purpose Flour",
-      "1/2 cup of chopped Walnuts",
-      "pinch of salt",
-      "1/4 cup of Cocoa",
+      "1 cup Sugar",
+      "3/4 cup All-Purpose Flour",
+      "1/2 cup Chopped Walnuts",
+      "Pinch of Salt",
+      "1/4 cup Cocoa",
       "1/2 cup Butter"
     ],
     "instructions": "Cheese Layer: Beat Cheese and Egg well. Blend Sugar and Flour gradually beating until well blended. Stir in Cherries. Set aside.\n\nBrownie layer: Beat Eggs until frothy. Add Sugar, Flour, Nuts, Salt. Melt while stirring Butter and Cocoa. Add rest of ingredients. Stir well.\n\nSpread 2/3 of brownie mixture in a greased 8x8 pan. Carefully spread cheese filling over. Cover completely with remaining brownie mixture. Bake in 350°F oven for 30-35 mins.",
-    "snippet": "1 pkg. 4 oz.Cream Cheese, 1 Egg, 1/2 cup Sugar, 2 Tbsp. Flour, and 8 more ingredients..."
+    "snippet": "1 pkg., 1 Egg, 1/2 cup Sugar, 2 Tbsp. Flour, and 8 more ingredients..."
   },
   {
     "id": "crushed-pineapple-cake",
@@ -879,19 +884,21 @@
     "category": "Cookies",
     "source": "Mum",
     "ingredients": [
+      "--- Dough ---",
       "2 cups Brown Sugar",
       "3/4 cup Butter",
       "2 Eggs",
       "3 cups Flour",
-      "1/2 tsp. Cream of Tarter",
-      "1 tsp. Soda",
-      "Salt",
-      "Vanilla",
-      "Filling : 3/4 lb. Dates",
+      "1/2 tsp. Cream of Tartar",
+      "1 tsp. Baking Soda",
+      "1/2 tsp. Salt",
+      "1 tsp. Vanilla",
+      "--- Filling ---",
+      "3/4 lb. Dates",
       "1/4 cup Sugar",
-      "1 1/4 cup Water"
+      "1 1/4 cups Water"
     ],
-    "instructions": "Cook filling. Cool. Divide dough in 4 pieces. Roll to about 1/4 inch. Spread with filling. Roll like a jelly roll. Freeze then slice and bake. 350 10-15 mins.",
+    "instructions": "Filling: Combine dates, 1/4 cup sugar, and 1 1/4 cups water in a saucepan; cook until thick and smooth. Cool completely.\n\nDough: Cream butter and brown sugar until light; beat in eggs and vanilla. Whisk together flour, cream of tartar, baking soda, and salt; blend into butter mixture to form a soft dough.\n\nDivide dough into 4 pieces. Roll each piece out to about 1/4 inch thick, spread with cooled date filling, and roll up like a jelly roll. Freeze until firm, then slice and bake at 350°F for 10-15 minutes.\n\nNote: Dough mixing steps and estimated salt (1/2 tsp.) and vanilla (1 tsp.) amounts were added from classic date pinwheel recipes.",
     "snippet": "2 cups Brown Sugar, 3/4 cup Butter, 2 Eggs, 3 cups Flour, and 7 more ingredients..."
   },
   {
@@ -959,13 +966,13 @@
       "2 Eggs",
       "2 cups Flour",
       "2 tsp. Baking Powder",
-      "4 oz. Chocolate",
+      "4 oz. Unsweetened Chocolate (melted)",
       "1 cup Milk",
       "1 cup chopped Walnuts",
       "2 tsp. Vanilla",
       "1/2 tsp. Salt",
       "--- Icing ---",
-      "1 1/2 oz. Chocolate",
+      "1 1/2 oz. Unsweetened Chocolate",
       "1/4 cup Butter",
       "Pinch of Salt",
       "1 Egg",
@@ -974,7 +981,7 @@
       "1 1/3 cups Icing Sugar",
       "Chopped Nuts (for sprinkling)"
     ],
-    "instructions": "Combine ingredients as with any ordinary butter cake recipe. Bake in square cake pan at 300°F for 45 mins. Cool.\n\nIcing: Melt 1 1/2 oz. chocolate and 1/4 cup butter together with a pinch of salt. Beat in egg, vanilla, lemon juice, and icing sugar. Spread over cooled cake and sprinkle with chopped nuts. Let cake stand 24 hours before cutting!!",
+    "instructions": "Combine cake ingredients as with any ordinary butter cake recipe, stirring in the melted chocolate and chopped walnuts. Bake in a greased square cake pan at 300°F for 45 minutes. Cool completely.\n\nIcing: Melt 1 1/2 oz. unsweetened chocolate and 1/4 cup butter together with a pinch of salt. Beat in egg, vanilla, lemon juice, and icing sugar. Spread over cooled cake and sprinkle with chopped nuts.\n\nLet cake stand 24 hours before cutting!! (Food-safety note: Because the icing contains a raw egg, store the frosted cake refrigerated during the 24-hour rest and until serving — or use a pasteurized egg.)",
     "snippet": "1/2 cup Butter, 1 cup White Sugar, 1 cup Brown Sugar, 2 Eggs, and 15 more ingredients..."
   },
   {
@@ -1321,7 +1328,7 @@
       "3/4 cup Butter",
       "1 can Sweetened condensed Milk"
     ],
-    "instructions": "Combine flour and sugar. Cut in Butter until mixture is crumbly. Press firmly into a 9x13 greased pan. Bake 350 for 12 mins or until light golden brown. Pour Sweetened milk over crust. Sprinkle with mixture of choc. chips, toffee bits and almonds. Press down firmly. Bake 25 to 30 mins or until lightly browned.",
+    "instructions": "Combine flour and sugar. Cut in butter until mixture is crumbly. Press firmly into a greased 9 x 13 inch pan. Bake at 350°F for 12 minutes or until light golden brown.\n\nPour sweetened condensed milk evenly over crust. Sprinkle with chocolate chips, flaked coconut, Skor toffee bits, and sliced almonds. Press down firmly.\n\nBake at 350°F for 25 to 30 minutes or until lightly browned. Cool completely before slicing into bars.",
     "snippet": "1 1/2 cup Chocolate chips, 3/4 cup flaked Coconut, 3/4 cup Skor toffee bits, 1/2 cup sliced Almonds, and 4 more ingredients..."
   },
   {
@@ -1386,7 +1393,7 @@
       "1/3 cup Sugar",
       "3/4 cup Flour"
     ],
-    "instructions": "Combine apple juice, sugar, cream of tartar, and cinnamon in a saucepan. Stir and bring to a rolling boil.\n\nDrop in Ritz wafers. Do not stir! Boil gently for 2 minutes.\n\nPour wafer and syrup mixture carefully into unbaked pie shell.\n\nCombine topping ingredients (butter, sugar, flour) with a fork until crumbly; sprinkle evenly over pie.\n\nBake at 450°F (\"hot oven\") for 10-15 minutes or until pastry is golden brown and cooked through.",
+    "instructions": "Combine apple juice, sugar, cream of tartar, and cinnamon in a saucepan. Stir and bring to a rolling boil.\n\nDrop in Ritz wafers. Do not stir! Boil gently for 2 minutes.\n\nPour wafer and syrup mixture carefully into unbaked pie shell.\n\nCombine topping ingredients (butter, sugar, flour) with a fork until crumbly; sprinkle evenly over pie.\n\nBake at 450°F for 10-15 minutes, then reduce oven temperature to 350°F and bake 20-30 minutes longer (or bake at 425°F for 30-35 minutes) until pastry is golden brown and filling is bubbly.",
     "snippet": "1 Unbaked 9-inch Pie Shell, 2 cups Apple Juice, 1 cup White Sugar, 1 tsp. Cream of Tartar, and 5 more ingredients..."
   },
   {
@@ -1431,7 +1438,7 @@
       "1/2 cup salad oil",
       "2 tsp. vanilla"
     ],
-    "instructions": "In bowl beat 3 Eggs, 1/2 cup salad oil, 2 tsp. vanilla. Stir into flour mixture until batter is just combined. Spoon into well greased muffin cups. Bake 350 -20 mins.",
+    "instructions": "In a large bowl, combine flour, white sugar, baking soda, cinnamon, and salt; stir in grated carrot, raisins, nuts, coconut, and grated apple.\n\nIn a separate bowl, beat 3 eggs, 1/2 cup salad oil, and 2 tsp. vanilla. Stir wet mixture into the flour and fruit mixture until batter is just combined.\n\nSpoon into well-greased muffin cups. Bake at 350°F for 20 minutes.",
     "snippet": "2 cups flour, 1 1/4 cup white sugar, 2 tsp. Baking soda, 2 tsp. cinnamon, and 9 more ingredients..."
   },
   {
@@ -1503,7 +1510,7 @@
     "source": "Mum",
     "ingredients": [
       "1 cup Brown Sugar",
-      "1/2 cup White",
+      "1/2 cup White Sugar",
       "1 cup Molasses",
       "1 cup Shortening",
       "1 tsp. Salt",
@@ -1515,7 +1522,7 @@
       "3-4 cups Flour"
     ],
     "instructions": "Cream shortening and sugars. Beat in molasses and eggs. Dissolve soda in the hot water and add with the vinegar. Mix in salt, ginger, nutmeg and enough flour to make a soft dough.\n\nPreheat oven to 375°F. Drop dough by spoonfuls onto a greased cookie sheet. Bake 375 12 -15 mins.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "1 cup Brown Sugar, 1/2 cup White, 1 cup Molasses, 1 cup Shortening, and 7 more ingredients..."
+    "snippet": "1 cup Brown Sugar, 1/2 cup White Sugar, 1 cup Molasses, 1 cup Shortening, and 7 more ingredients..."
   },
   {
     "id": "nana-s-gingersnaps",
@@ -1676,19 +1683,23 @@
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "--- Topping ---",
       "1/3 cup Butter",
       "1/2 cup Brown Sugar",
       "3 Tbsp. Corn Syrup",
+      "2-3 ripe Peaches (peeled, pitted, and sliced — or 1 1/2 cups drained canned sliced peaches)",
+      "--- Cake ---",
       "1/4 cup Shortening",
       "1/2 cup Sugar",
       "2 Eggs",
-      "1/4 cup Almond Extract",
+      "1/4 tsp. Almond Extract",
+      "1 1/4 cups Flour",
       "1 1/2 tsp. Baking Powder",
       "1/4 tsp. Salt",
       "1/4 cup Milk"
     ],
-    "instructions": "Put butter and brown sugar in a nine inch pan over low heat to blend and cook just until mixture bubbles. Add corn syrup. Place sliced peaches in the mixture. Make cake mixture and spoon batter over peaches. Bake 350 35 mins. Cool on cake rack 10 mins, then invert over serving plate letting all juices drip over cake.",
-    "snippet": "1/3 cup Butter, 1/2 cup Brown Sugar, 3 Tbsp. Corn Syrup, 1/4 cup Shortening, and 6 more ingredients..."
+    "instructions": "Topping: Put 1/3 cup butter and 1/2 cup brown sugar in a 9-inch pan over low heat to blend and cook just until mixture bubbles. Stir in corn syrup. Arrange sliced fresh peaches (or drained canned peaches) evenly over the brown sugar mixture.\n\nCake: Cream shortening and 1/2 cup sugar until light. Beat in eggs and 1/4 tsp. almond extract. Whisk together 1 1/4 cups flour, baking powder, and salt; add to creamed mixture alternately with milk, mixing just until combined.\n\nSpoon batter evenly over the peaches. Bake at 350°F for 35 minutes (or until a toothpick inserted in the center comes out clean). Cool on a cake rack for 10 minutes, then invert over a serving plate, letting all juices drip over the cake.\n\nNote: Flour (1 1/4 cups), sliced peaches, cake-mixing steps, and the almond extract correction (1/4 tsp. instead of \"1/4 cup\" on the card) were updated from matching classic peach upside-down cake recipes.",
+    "snippet": "1/3 cup Butter, 1/2 cup Brown Sugar, 3 Tbsp. Corn Syrup, 2-3 ripe Peaches, and 8 more ingredients..."
   },
   {
     "id": "peanut-butter-cookies",
@@ -1881,15 +1892,16 @@
       "1/2 cup Brown Sugar",
       "2 Tbsp. Molasses",
       "1 Tbsp. Butter (melted)",
-      "1 Tbsp. Cinnamon",
+      "1 tsp. Cinnamon",
       "1/2 tsp. Ginger",
       "1/2 tsp. Salt",
       "2 Eggs",
       "1 cup Blend (top milk)",
-      "1 tsp. Lemon"
+      "1 tsp. Lemon",
+      "1 Unbaked 9-inch Pie Shell"
     ],
-    "instructions": "Add sugar, molasses, spices, salt and melted butter to pumpkin or squash. Beat eggs slightly and add. Then add milk and mix thoroughly. Put in an unbaked pie shell. Bake 475 for 10 mins then 325 for 45 mins.",
-    "snippet": "1 cup Pumpkin or Squash, 1/2 cup Brown Sugar, 2 Tbsp. Molasses, 1 Tbsp. Butter, and 6 more ingredients..."
+    "instructions": "Add brown sugar, molasses, cinnamon, ginger, salt, lemon (extract or zest), and melted butter to pumpkin or squash. Beat eggs slightly and add. Then add milk (blend/top milk) and mix thoroughly.\n\nPour into an unbaked 9-inch pie shell. Bake at 475°F for 10 minutes, then reduce heat to 325°F and bake for 45 minutes until set.\n\nNote: Cinnamon was adjusted to 1 tsp. from classic matching proportions (the original card had a likely tsp./Tbsp. typo of \"1 Tbsp. cinnamon\" for 1 cup pumpkin).",
+    "snippet": "1 cup Pumpkin or Squash, 1/2 cup Brown Sugar, 2 Tbsp. Molasses, 1 Tbsp. Butter, and 7 more ingredients..."
   },
   {
     "id": "quick-and-easy-chili",
@@ -1963,13 +1975,19 @@
     "category": "Pies & Tarts",
     "source": "Mum",
     "ingredients": [
+      "--- Filling ---",
+      "1 Baked Pie Shell",
       "2 cups Rhubarb",
       "1 cup Sugar",
       "1 Tbsp. Corn Starch",
-      "3 Egg Yolks"
+      "3 Egg Yolks",
+      "--- Meringue ---",
+      "3 Egg Whites",
+      "3 Tbsp. Water",
+      "3 Tbsp. Sugar"
     ],
-    "instructions": "Mix sugar and corn starch together. Add to cut up rhubarb. Cook until creamy. Add beaten egg yolks. Cool. Pour into a baked pie shell.\n\nMeringue: 3 egg whites, 3 Tbsp. water. Beat egg whites and water until they form stiff peaks. Add about 3 Tbsp. sugar. Cover pie. Bake 425 until golden brown.",
-    "snippet": "2 cups Rhubarb, 1 cup Sugar, 1 Tbsp. Corn Starch, 3 Egg Yolks"
+    "instructions": "Filling: Mix 1 cup sugar and corn starch together. Add to cut-up rhubarb and cook until creamy. Add beaten egg yolks and cool. Pour into a baked pie shell.\n\nMeringue: Beat 3 egg whites and 3 Tbsp. water until they form stiff peaks; gradually beat in 3 Tbsp. sugar. Spread over pie, sealing edges to crust.\n\nBake at 425°F until meringue is golden brown.",
+    "snippet": "1 Baked Pie Shell, 2 cups Rhubarb, 1 cup Sugar, 1 Tbsp. Corn Starch, and 4 more ingredients..."
   },
   {
     "id": "rhubarb-delight",
@@ -2068,14 +2086,14 @@
       "1 cup Butter",
       "1/2 cup Icing Sugar",
       "2 tsp. Vanilla",
-      "1 3/4 cup Flour",
+      "1 3/4 cups Flour",
       "1/2 cup Corn Starch",
-      "3/4 tsp.Baking Powder",
-      "1/4 tsp.Salt",
+      "3/4 tsp. Baking Powder",
+      "1/4 tsp. Salt",
       "1 cup Skor Toffee Bits"
     ],
-    "instructions": "Roll in 1\" balls. Bake 350 about 15 mins. When cool may be dusted with Icing Sugar.",
-    "snippet": "1 cup Butter, 1/2 cup Icing Sugar, 2 tsp. Vanilla, 1 3/4 cup Flour, and 4 more ingredients..."
+    "instructions": "Cream butter and icing sugar until light and fluffy; beat in vanilla. Combine flour, corn starch, baking powder, and salt, and blend into the butter mixture. Stir in Skor toffee bits.\n\nRoll dough into 1\" balls and place on an ungreased cookie sheet. Bake at 350°F for about 15 minutes. When cool, may be dusted with icing sugar.\n\nNote: Standard mixing steps were added from classic shortbread meltaway recipes; the original card noted only rolling and baking details.",
+    "snippet": "1 cup Butter, 1/2 cup Icing Sugar, 2 tsp. Vanilla, 1 3/4 cups Flour, and 4 more ingredients..."
   },
   {
     "id": "snicker-doodle-coffee-cake",
@@ -2125,14 +2143,14 @@
     "source": "Mum",
     "ingredients": [
       "7 or 8 lbs. Point Brisket",
-      "5 Tbsp. Salt",
+      "5 Tbsp. Salt (reduce by the weight/amount of Pink Curing Salt #1 used)",
       "5 Tbsp. Sugar",
       "Dash of Cinnamon",
       "3 cloves of Garlic (sliced)",
-      "2 Tbsp. Saltpetre",
+      "2 Tbsp. Saltpetre (OMIT — replace with Pink Curing Salt #1 at 0.25% of meat weight; see note below)",
       "5 Tbsp. Mixed Whole Spices"
     ],
-    "instructions": "Place meat on heavy foil. Wipe surface dry and rub with tenderizer. Take a sharp knife and poke small holes throughout the brisket; insert slices of garlic into the holes.\n\nMix salt, sugar, dash of cinnamon, saltpetre, and whole mixed spices thoroughly. Rub spices and salt deeply into both sides of the brisket.\n\nWrap foil tightly around the meat and refrigerate for 6 days, turning daily. Bake at 300°F for about 3 hours until tender.",
+    "instructions": "Place meat on heavy foil. Wipe surface dry and rub with tenderizer. Take a sharp knife and poke small holes throughout the brisket; insert slices of garlic into the holes.\n\nMix salt, sugar, dash of cinnamon, saltpetre, and whole mixed spices thoroughly. Rub spices and salt deeply into both sides of the brisket.\n\nWrap foil tightly around the meat and refrigerate for 6 days, turning daily. Bake at 300°F for about 3 hours until tender.\n\nModern Curing Note (Important): Omit the original 2 Tbsp. saltpetre and NEVER substitute Pink Curing Salt #1 (Prague Powder #1) 1:1. Instead, weigh the brisket and use Pink Curing Salt #1 at 0.25% of the meat's weight (2.5 g per kg, or about 8–9 g / ~1 1/2 tsp. for a 7–8 lb. brisket). Because Pink Salt #1 is 93.75% regular salt, reduce the regular salt by the same weight/amount as the Pink Salt #1 used (for a weight-based equilibrium cure, target ~2%–2.5% total salt by meat weight, including the 0.25% Pink Salt #1).",
     "snippet": "7 or 8 lbs. Point Brisket, 5 Tbsp. Salt, 5 Tbsp. Sugar, Dash of Cinnamon, and 3 more ingredients..."
   },
   {
@@ -2222,7 +2240,7 @@
       "2 eggs",
       "1/4 cup chopped onion"
     ],
-    "instructions": "In large bowl beat eggs. Add butter, flour, milk, salt and baking powder. Stir in cheese, cooked onion and spinach. Spoon into 9\"x13\" greased pan and level. Bake 350° 35 minutes. Cool and cut into bite-sized squares. Freezes well. (Defrost and reheat 15 mins.) Makes 45 pieces.",
+    "instructions": "Sauté chopped onion in a little butter until tender (or cook briefly in the microwave).\n\nIn a large bowl, beat eggs. Add softened butter, flour, milk, salt, and baking powder. Stir in shredded cheddar cheese, cooked onion, and chopped spinach.\n\nSpoon into a greased 8\" x 8\" pan and level. Bake at 350°F for 35 minutes. Cool and cut into bite-sized squares. Freezes well (defrost and reheat 15 minutes).\n\nNote: Pan size was adjusted from 9\" x 13\" to 8\" x 8\" to match these half-batch quantities (double all ingredients for a 9\" x 13\" pan, which makes ~45 pieces).",
     "snippet": "1 - 10 oz pkg. fresh spinach, 2 tbsp. softened butter, 1/2 cup milk, 1/2 cup flour, and 5 more ingredients..."
   },
   {
@@ -2249,6 +2267,7 @@
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "2/3 cup Shortening (or softened butter)",
       "2 1/2 cup Flour",
       "1 1/4 cup Sugar",
       "1 tsp. Salt",
@@ -2263,8 +2282,8 @@
       "3 Eggs",
       "1/2 cup Milk"
     ],
-    "instructions": "Preheat oven to 375°F. Grease two layer pans or a 9 x 13 pan.\n\nStir together flour, sugar, salt, cinnamon, cloves, nutmeg, allspice, baking powder and baking soda. Beat eggs with molasses and milk and stir into the dry ingredients until smooth.\n\nCook as two layers or in a 9 x 13 pan bake 375 for 35 mins.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "2 1/2 cup Flour, 1 1/4 cup Sugar, 1 tsp. Salt, 1 tsp. Cinnamon, and 9 more ingredients..."
+    "instructions": "Preheat oven to 375°F. Grease and flour two layer pans or a 9 x 13 inch pan.\n\nCream 2/3 cup shortening (or softened butter) and 1 1/4 cups sugar until light and fluffy. Beat in eggs one at a time, then stir in molasses.\n\nWhisk together flour, salt, cinnamon, cloves, nutmeg, allspice, baking powder, and baking soda. Add dry ingredients to creamed mixture alternately with the milk (2/3 cup, then 1/2 cup — 1 1/6 cups total), mixing until smooth.\n\nBake as two layers or in a 9 x 13 inch pan at 375°F for 35 minutes, until a toothpick inserted in the center comes out clean.\n\nNote: 2/3 cup shortening and mixing steps were added from the matching heirloom Sunday Spice Cake recipe; the original card omitted the fat and mixing steps.",
+    "snippet": "2/3 cup Shortening, 2 1/2 cup Flour, 1 1/4 cup Sugar, 1 tsp. Salt, and 10 more ingredients..."
   },
   {
     "id": "sweet-and-sour-meatballs",
