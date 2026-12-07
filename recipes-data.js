@@ -1,5 +1,38 @@
 window.__RECIPES_FALLBACK__ = [
   {
+    "id": "5-cup-salad",
+    "title": "5 Cup Salad",
+    "filename": "5 Cup Salad.html",
+    "category": "Salads",
+    "source": "Mum",
+    "ingredients": [
+      "1 cup Miniature Marshmallows",
+      "1 cup Coconut",
+      "1 cup Mandarin Oranges (well drained)",
+      "1 cup Crushed Pineapple (well drained)",
+      "1 cup Sour Cream"
+    ],
+    "instructions": "Drain mandarin oranges and crushed pineapple well. Mix all ingredients together and refrigerate for 1 hour before serving.",
+    "snippet": "1 cup Miniature Marshmallows, 1 cup Coconut, 1 cup Mandarin Oranges, 1 cup Crushed Pineapple, and 1 more ingredient..."
+  },
+  {
+    "id": "agnes-macdonald-s-fudge",
+    "title": "Agnes MacDonald's Fudge",
+    "filename": "Agnes MacDonald's Fudge.html",
+    "category": "Desserts",
+    "source": "Agnes MacDonald",
+    "ingredients": [
+      "1 cup White Sugar",
+      "2 cups Brown Sugar",
+      "1/4 lb. (1/2 cup) Butter",
+      "3 Tbsp. Corn Syrup",
+      "1/2 cup Milk (can use coffee cream or whole milk)",
+      "1 Tbsp. Vanilla"
+    ],
+    "instructions": "Mix white sugar, brown sugar, corn syrup, butter, and milk (you can use coffee cream or whole milk). Cook until the soft-ball stage (235°F–238°F, when a small amount dropped in cold water forms a soft ball).\n\nRemove from heat, add vanilla, and beat until thick and creamy. Pour into a greased 8x8 or 9x9-inch pan and let set before cutting.",
+    "snippet": "1 cup White Sugar, 2 cups Brown Sugar, 1/4 lb., 3 Tbsp. Corn Syrup, and 2 more ingredients..."
+  },
+  {
     "id": "apple-crunch",
     "title": "Apple Crunch",
     "filename": "Apple Crunch.html",
@@ -59,7 +92,7 @@ window.__RECIPES_FALLBACK__ = [
     "ingredients": [
       "2 Eggs",
       "1 cup Mashed Bananas",
-      "1/3 cup melted Butter",
+      "1/3 cup melted Butter (about 2.6 oz.)",
       "1 3/4 cup Flour",
       "1/4 cup Nuts",
       "1/2 cup Sugar",
@@ -90,7 +123,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/4 cup Sugar",
       "Dash of Salt"
     ],
-    "instructions": "Mix sugar, corn starch and salt together in a saucepan. Add milk. Cook over medium heat until it begins to thicken. Add egg yolks, beating well. Cook until thick. Add vanilla. Cool.\n\nPlace 1/3 of filling in baked pie shell. Add layer of bananas. Repeat, finishing with filling. Cover with meringue. Bake 425 until meringue is golden brown.",
+    "instructions": "Mix sugar, corn starch and salt together in a saucepan. Add milk. Cook over medium heat until it begins to thicken. Add egg yolks, beating well. Cook until thick. Add vanilla. Cool.\n\nPlace 1/3 of filling in baked pie shell. Add layer of bananas. Repeat, finishing with filling. Cover with meringue. Bake 425 until meringue is golden brown.\n\nMicrowave Method (from handwritten note): Microwave milk, sugar, corn starch, and salt on Medium for approx. 3 minutes, 3 times, until thick, adding the egg yolks after the first couple of heatings. Stir in vanilla and sliced bananas after cooking.",
     "snippet": "3/4 cup Sugar, 3 Tbsp. Corn Starch, 1/2 tsp. Salt, 2 cups Milk, and 6 more ingredients..."
   },
   {
@@ -131,7 +164,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 tsp. Baking Powder",
       "1/2 cup Mashed Bananas"
     ],
-    "instructions": "Preheat oven to 350°F. Grease a 9 x 9 inch pan.\n\nCream butter and sugar until light. Beat in egg. Dissolve baking soda in the sour milk. Stir flour and baking powder together and add to the creamed mixture alternately with the sour milk. Stir in mashed bananas.\n\nSpread batter in pan. Bake 350 - 30 mins. Cool and cut into squares.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "instructions": "Preheat oven to 350°F. Grease a 9 x 9 inch pan.\n\nCream butter and sugar until light. Beat in egg. Dissolve baking soda in the sour milk. Stir flour and baking powder together and add to the creamed mixture alternately with the sour milk. Stir in mashed bananas.\n\nSpread batter in pan. Bake 350 - 30 mins. Cool, frost with chocolate icing, and cut into squares.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
     "snippet": "1/4 cup Butter, 1/4 cup Sour Milk, 1/2 tsp. Baking Soda, 1 cup Flour, and 4 more ingredients..."
   },
   {
@@ -217,20 +250,22 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "--- Cake ---",
       "2 cups Flour",
       "2 tsp. Baking Powder",
       "1/2 tsp. Salt",
       "1/4 cup Shortening",
       "3/4 cup Sugar",
       "2 cups Blueberries",
-      "1 Egg beaten",
+      "1 Egg (beaten)",
       "1/2 cup Milk",
-      "Topping 1/2 cup Sugar",
+      "--- Topping ---",
+      "1/2 cup Sugar",
       "1/4 cup Flour",
       "1/2 tsp. Cinnamon",
       "1/4 cup Butter"
     ],
-    "instructions": "Preheat oven to 375°F. Grease a 9 x 9 inch pan.\n\nCream shortening and sugar. Beat in egg. Sift flour, baking powder and salt and add alternately with the milk. Gently fold in blueberries. Spread in pan.\n\nTopping: Mix sugar, flour and cinnamon. Cut in butter until crumbly. Sprinkle over batter.\n\nBake 375 for about 40-45 mins.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "instructions": "Preheat oven to 375°F. Grease a 9 x 9 inch pan.\n\nCream shortening and sugar. Beat in egg. Sift flour, baking powder and salt and add alternately with the milk. Gently fold in blueberries. Spread in pan.\n\nTopping: Mix sugar, flour and cinnamon. Cut in butter until crumbly. Sprinkle over batter.\n\nBake at 375°F for 40-45 minutes.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
     "snippet": "2 cups Flour, 2 tsp. Baking Powder, 1/2 tsp. Salt, 1/4 cup Shortening, and 8 more ingredients..."
   },
   {
@@ -241,7 +276,7 @@ window.__RECIPES_FALLBACK__ = [
     "source": "Mum",
     "ingredients": [
       "1/2 cup Warm Water",
-      "2 pkgs. Dry Yeast",
+      "2 pkgs. Dry Yeast (2 Tbsp.)",
       "3/4 cup Lukewarm Milk",
       "1/4 cup Sugar",
       "1 tsp. Salt",
@@ -250,11 +285,11 @@ window.__RECIPES_FALLBACK__ = [
       "1 tsp. grated Lemon Rind",
       "1/4 tsp. Mace",
       "1/2 cup Raisins",
-      "1/2 cup chopped Candied Fruit",
+      "1/2 cup Mixed Fruit (or chopped Candied Fruit)",
       "1/2 cup slivered Almonds",
       "4 1/4 to 4 3/4 cups Flour"
     ],
-    "instructions": "Soak yeast in 1/2 cup warm water for 5 minutes. Beat in milk, sugar, salt, shortening, eggs, lemon rind, and mace with 1 cup flour until smooth.\n\nStir in candied fruit, raisins, and almonds. Gradually add remaining flour until dough forms. Knead on floured surface until smooth and elastic. Place in greased bowl, cover, and let rise until doubled.\n\nDivide dough into 4 parts. Shape 3 parts into 9-inch ropes and braid them into a base loaf. Divide the 4th part into 3 smaller ropes, braid, and place on top of base loaf. Let rise 45-60 minutes.\n\nBake at 350°F for 40-50 minutes. While warm, frost with thin vanilla icing and garnish with candied cherries.",
+    "instructions": "Soak yeast in 1/2 cup warm water for 5 minutes. Pour lukewarm milk over sugar and stir. Beat in salt, shortening, eggs, lemon rind, mace, and yeast mixture with 1 cup flour until smooth.\n\nStir in mixed fruit, raisins, and slivered almonds. Gradually add remaining flour until dough leaves sides of bowl and forms a soft ball. Knead on floured surface until smooth and elastic. Place in greased bowl, cover, and let rise about 1 to 1 1/2 hours until doubled.\n\nPunch down and divide into 4 equal parts. Roll 3 parts into strips about 14 inches long, place on a greased baking sheet, and form into a braid. Cut the remaining piece into 9-inch strips, braid, and place on top. Let rise again until doubled (about 45-60 minutes).\n\nBake at 350°F for 40-50 minutes. Frost with thin icing and decorate with cherries.",
     "snippet": "1/2 cup Warm Water, 2 pkgs. Dry Yeast, 3/4 cup Lukewarm Milk, 1/4 cup Sugar, and 9 more ingredients..."
   },
   {
@@ -265,17 +300,18 @@ window.__RECIPES_FALLBACK__ = [
     "source": "Mum",
     "ingredients": [
       "1 Chicken (cooked and cut up)",
-      "Broccoli (cooked until tender)",
+      "2 pkgs. Broccoli (cooked until tender and drained)",
       "1 cup Mayonnaise",
       "1 can Cream of Chicken Soup",
       "1 can Cheddar Cheese Soup",
       "4 Tbsp. Lemon Juice",
-      "Pepper",
-      "Paprika",
-      "Parmesan Cheese"
+      "1/2 to 1 tsp. Curry Powder (to taste)",
+      "1/4 tsp. Black Pepper (to taste)",
+      "1/4 to 1/2 cup Grated Parmesan Cheese (for topping)",
+      "Paprika (for sprinkling)"
     ],
-    "instructions": "Preheat oven to 350°F. Grease a 13\" x 9\" pan.\n\nArrange cooked broccoli in the pan and top with the cooked, cut up chicken. Mix mayonnaise, cream of chicken soup, cheddar cheese soup and lemon juice and pour over the chicken. Sprinkle with pepper, Parmesan cheese and paprika.\n\nBake 350 for 30 mins in a 13\" x 9\" pan, until bubbly.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "1 Chicken, Broccoli, 1 cup Mayonnaise, 1 can Cream of Chicken Soup, and 5 more ingredients..."
+    "instructions": "Preheat oven to 350°F. Lightly grease a 13\" x 9\" baking pan.\n\nArrange cooked, well-drained broccoli evenly across the bottom of the pan and top with the cooked, cut-up chicken.\n\nIn a bowl, whisk together mayonnaise, cream of chicken soup, cheddar cheese soup, lemon juice, curry powder, and black pepper until smooth. Spread evenly over the chicken and broccoli. Sprinkle top with grated Parmesan cheese and paprika.\n\nBake uncovered at 350°F for 30 minutes until hot, bubbly, and lightly golden.\n\nNote: Estimated seasoning amounts and assembly steps were added from classic similar Broccoli Curry Chicken (Chicken Divan) recipes; the original card ('Broccoli Curry Chicken') listed the ingredients, bake time, and pan size.",
+    "snippet": "1 Chicken, 2 pkgs. Broccoli, 1 cup Mayonnaise, 1 can Cream of Chicken Soup, and 6 more ingredients..."
   },
   {
     "id": "buffet-chicken",
@@ -296,6 +332,23 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Preheat oven 350 melt butter in sauce pan. Add remaining ingredients. Pour over chicken. Bake 45 mins. baste occasionally.",
     "snippet": "4 Chicken Breasts, 1/4 cup Butter, 1/4 cup Dijon Mustard, 1 tsp. Salt, and 5 more ingredients..."
+  },
+  {
+    "id": "butter-tarts",
+    "title": "Butter Tarts",
+    "filename": "Butter Tarts.html",
+    "category": "Pies & Tarts",
+    "source": "Mum",
+    "ingredients": [
+      "1/4 cup Butter",
+      "1 cup Brown Sugar",
+      "1 Egg (beaten)",
+      "1/2 cup Seedless Raisins or Currants",
+      "1 Tbsp. Lemon Juice",
+      "Pastry-lined Tart Tins (see Never Fail Pastry)"
+    ],
+    "instructions": "Pour boiling water over the raisins and let stand for 5 minutes to soften; drain. Cream the butter. Add sugar gradually and mix thoroughly until light. Add beaten egg, a little at a time, blending well after each addition. Stir in the drained raisins and lemon juice.\n\nFill pastry-lined tart tins with a teaspoonful of the mixture and bake in a 375°F oven for 15–20 minutes or until pastry is golden brown.",
+    "snippet": "1/4 cup Butter, 1 cup Brown Sugar, 1 Egg, 1/2 cup Seedless Raisins or Currants, and 2 more ingredients..."
   },
   {
     "id": "canadian-style-tea-biscuits",
@@ -347,7 +400,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 tsp. Soda",
       "1 tsp. Salt",
       "2 tsp. Cinnamon",
-      "3 cups grated Raw Carrots",
+      "3 cups grated Raw Carrots (about 1 lb.)",
       "1 cup finely chopped Walnuts",
       "1 cup Cooking Oil",
       "--- Cream Cheese Icing ---",
@@ -357,7 +410,7 @@ window.__RECIPES_FALLBACK__ = [
       "3 1/2 cups Icing Sugar",
       "1/4 tsp. Salt"
     ],
-    "instructions": "Preheat oven to 325°F. Grease and flour a 9 x 13 inch pan.\n\nBeat sugar, cooking oil and eggs together. Sift flour, baking powder, soda, salt and cinnamon and blend into the egg mixture. Fold in grated carrots and walnuts. Pour into pan.\n\nBake 325 for about 1 hour. Cool completely.\n\nIcing: Beat cream cheese, cooking oil and vanilla until smooth. Gradually beat in icing sugar and salt. Spread over cooled cake.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "instructions": "Preheat oven to 325°F. Grease and flour a 9 x 13 inch pan.\n\nBeat sugar, cooking oil and eggs together. Sift flour, baking powder, soda, salt and cinnamon and blend into the egg mixture. Fold in grated carrots and walnuts. Pour into pan.\n\nBake at 325°F for about 1 hour. Cool completely.\n\nIcing: Beat cream cheese, 1 Tbsp. cooking oil (reduced from 3 Tbsp. on the printed card for a thicker icing; softened butter can also be used), and vanilla until smooth. Gradually beat in icing sugar and salt. Spread over cooled cake.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
     "snippet": "2 cups Sugar, 4 Eggs, 2 cups Flour, 2 tsp. Baking Powder, and 11 more ingredients..."
   },
   {
@@ -367,14 +420,14 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Appetizers",
     "source": "Mum",
     "ingredients": [
-      "2 packages (250 g each) Cream Cheese",
+      "2 packages (250 g each) Philadelphia Cream Cheese",
       "3 or 4 Green Onions (diced fine)",
       "2 or 3 Dashes of Worcestershire Sauce",
       "2 or 3 Dashes of Soya Sauce",
       "2 or 3 Dashes of Tabasco Sauce",
       "1 pkg. of Summer Sausage or Salami"
     ],
-    "instructions": "Mix cream cheese, onion and sauces all together. Take 1/2 of the salami and dice very small. Add to cheese mixture. Roll cheese mixture into 2 balls. Then roll in remaining salami, which has been finely chopped.",
+    "instructions": "Mix cream cheese, onion and sauces all together. Take 1/2 of the salami and dice very small. Add to cheese mixture. Roll cheese mixture into 2 balls. Then roll in remaining finely chopped summer sausage or salami on wax paper.",
     "snippet": "2 packages, 3 or 4 Green Onions, 2 or 3 Dashes of Worcestershire Sauce, 2 or 3 Dashes of Soya Sauce, and 2 more ingredients..."
   },
   {
@@ -430,10 +483,11 @@ window.__RECIPES_FALLBACK__ = [
       "2 cups Flour",
       "1/2 tsp. Salt",
       "1 6 oz. pkg. Chocolate Chips",
-      "1 cup chopped Nuts"
+      "1 cup chopped Nuts",
+      "Icing Sugar (for rolling)"
     ],
-    "instructions": "Blend butter, sugar and vanilla. Beat in egg. Stir in flour mixture, chocolate chips and nuts. Shape into 1 inch balls. Place on ungreased cookie sheet. Bake 350 for 15-20 mins.",
-    "snippet": "3/4 cup Butter, 1/2 cup Sugar, 2 tsp. Vanilla, 1 Egg, and 4 more ingredients..."
+    "instructions": "Blend butter, sugar and vanilla. Beat in egg. Stir in flour, salt, chocolate chips and chopped nuts. Shape into 1-inch balls and place on an ungreased cookie sheet.\n\nBake at 350°F for 15-20 minutes. Cool slightly (about 20-30 minutes), then roll in icing sugar.\n\nNote: A second handwritten card uses 1/2 cup nuts instead of 1 cup (and omits salt on the other card).",
+    "snippet": "3/4 cup Butter, 1/2 cup Sugar, 2 tsp. Vanilla, 1 Egg, and 5 more ingredients..."
   },
   {
     "id": "chocolate-squares",
@@ -485,7 +539,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Gumdrops (chopped)",
       "Shredded Coconut (for rolling)"
     ],
-    "instructions": "Cream butter with brown and white sugar until fluffy. Add egg, water, and vanilla; beat well.\n\nCombine flour, baking powder, baking soda, and salt; stir into butter mixture. Fold in chopped gumdrops and rolled oats.\n\nChill dough for 1 hour. Shape into small balls and roll in shredded coconut.\n\nPlace on baking sheet and bake at 350°F for 15-20 minutes until lightly browned.",
+    "instructions": "Cream butter with brown and white sugar until fluffy. Add egg, water, and vanilla; beat well.\n\nCombine flour, baking powder, baking soda, and salt; stir into butter mixture. Fold in finely cut gumdrops and rolled oats.\n\nChill dough for 1 hour. Shape into small balls and roll in shredded coconut.\n\nPlace on a greased cookie sheet and bake at 350°F for 15-20 minutes until lightly browned.\n\nTip (from handwritten card): Dust gumdrops with icing sugar so they cut without sticking.",
     "snippet": "1/2 cup Butter, 1/2 cup Brown Sugar, 1/2 cup White Sugar, 1 Egg, and 9 more ingredients..."
   },
   {
@@ -527,7 +581,7 @@ window.__RECIPES_FALLBACK__ = [
       "3 Tbsp. Water",
       "1/4 cup Sugar"
     ],
-    "instructions": "Mix sugar, corn starch and salt in a saucepan. Add milk. Cook until it begins to thicken. Add egg yolks and beat well. Cook until thick. Remove from heat. Add coconut. Cool. Place in a baked pie shell.\n\nCover with meringue. Bake 425 until meringue is golden brown.",
+    "instructions": "Mix sugar, corn starch and salt in a saucepan. Add milk. Cook until it begins to thicken. Add egg yolks and beat well. Cook until thick. Remove from heat. Add coconut. Cool. Place in a baked pie shell.\n\nCover with meringue. Bake 425 until meringue is golden brown.\n\nMicrowave Method (from handwritten note): Microwave milk, sugar, corn starch, salt, and coconut on Medium for approx. 3 minutes, 3 times, until thick, adding the egg yolks after the first couple of heatings.",
     "snippet": "3/4 cup Sugar, 3 Tbsp. Corn Starch, 1/2 tsp. Salt, 2 cups Milk, and 5 more ingredients..."
   },
   {
@@ -602,28 +656,31 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
-      "1 1/2 cup Seedless Raisins",
-      "1 cup Currants",
-      "1 cup Separated Seeded Raisins",
-      "2 cups Candied Cherries",
-      "1 cup Almonds",
-      "1 cup Dates",
-      "1/2 cup Mixed Peel",
-      "1 1/2 cups Mixed Fruit",
-      "2 2/3 cup Flour",
-      "1 1/2 tsp. Baking Powder",
-      "3/4 tsp. Salt",
-      "1 1/2 tsp. Cinnamon",
-      "1/2 tsp. Ginger",
-      "1/4 tsp. Cloves",
-      "1 cup Butter",
-      "1 1/4 cups Brown Sugar",
-      "6 Eggs",
-      "1/4 cup Molasses",
-      "1/3 cup Strong Coffee"
+      "--- Fruit & Nuts (2 loaves; 1-loaf amounts in parentheses) ---",
+      "1 1/2 cups Seedless Raisins (1 loaf: 3/4 cup)",
+      "1 cup Currants (1 loaf: 1/2 cup)",
+      "1 cup Separated Seeded Raisins (1 loaf: 1/2 cup)",
+      "2 cups Candied Cherries (1 loaf: 1 cup)",
+      "1 cup Almonds (1 loaf: 1/2 cup)",
+      "1 cup Dates (1 loaf: 1/2 cup)",
+      "1/2 cup Mixed Peel (1 loaf: 1/4 cup)",
+      "1 1/2 cups Mixed Fruit (1 loaf: 3/4 cup)",
+      "--- Batter ---",
+      "2 2/3 cups Flour (1 loaf: 1 1/3 cups)",
+      "1 1/2 tsp. Baking Powder (1 loaf: 3/4 tsp.)",
+      "3/4 tsp. Salt (1 loaf: 3/8 tsp.)",
+      "1 1/2 tsp. Cinnamon (1 loaf: 3/4 tsp.)",
+      "1/2 tsp. Ginger (1 loaf: 1/4 tsp.)",
+      "1/4 tsp. Cloves (1 loaf: 1/8 tsp.)",
+      "1 cup Butter (1 loaf: 1/2 cup)",
+      "1 1/4 cups Brown Sugar (1 loaf: 5/8 cup)",
+      "6 Eggs (1 loaf: 3 eggs)",
+      "1/4 cup Molasses (1 loaf: 1/8 cup)",
+      "1/3 cup Strong Coffee (1 loaf: 1/6 cup)",
+      "Milk (for basting top while baking)"
     ],
-    "instructions": "Makes two loaf pans. Grease pans and line with brown paper. Baste top of cake with milk while baking. Place pan of water in oven while baking. Bake 300 for about 3 hours.",
-    "snippet": "1 1/2 cup Seedless Raisins, 1 cup Currants, 1 cup Separated Seeded Raisins, 2 cups Candied Cherries, and 15 more ingredients..."
+    "instructions": "Preheat oven to 300°F. Makes two loaf pans (halved amounts in parentheses make 1 loaf; bake time is the same for 1 or 2 loaves). Grease pans and line with brown paper.\n\nCream butter and brown sugar until fluffy; beat in eggs one at a time, then molasses. Sift flour, baking powder, salt, cinnamon, ginger, and cloves together and add alternately with strong coffee. Fold in raisins, currants, cherries, almonds, dates, mixed peel, and mixed fruit.\n\nSpoon into prepared pans. Place a pan of water in the oven while baking, and baste top of cake with milk while baking. Bake at 300°F for about 3 hours (whether baking 1 or 2 loaves).\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "snippet": "1 1/2 cups Seedless Raisins, 1 cup Currants, 1 cup Separated Seeded Raisins, 2 cups Candied Cherries, and 16 more ingredients..."
   },
   {
     "id": "date-pinwheels",
@@ -706,6 +763,7 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "--- Cake ---",
       "1 cup Butter",
       "1/2 cup Shortening",
       "3 cups Sugar",
@@ -718,12 +776,17 @@ window.__RECIPES_FALLBACK__ = [
       "1 tsp. Butter Extract",
       "1 tsp. Lemon Extract",
       "1 tsp. Vanilla Extract",
-      "Glaze: 1/2 cup Sugar",
-      "Glaze: 1/4 cup Water",
-      "Glaze: 1/2 tsp. each Coconut, Rum, Butter, Lemon, Vanilla extracts"
+      "--- Glaze ---",
+      "1/2 cup Sugar",
+      "1/4 cup Water",
+      "1/2 tsp. Coconut Extract",
+      "1/2 tsp. Rum Extract",
+      "1/2 tsp. Butter Extract",
+      "1/2 tsp. Vanilla Extract",
+      "1/2 tsp. Lemon Extract"
     ],
-    "instructions": "Cream butter, shortening, and sugar until light and fluffy. Add beaten eggs.\n\nCombine flour and baking powder; add to creamed mixture alternately with milk. Stir in the 5 flavor extracts.\n\nPour batter into a greased and floured 10-inch tube pan. Bake at 325°F for about 1 1/2 hours until a toothpick comes out clean.\n\nPrepare glaze: combine sugar, water, and extracts in a small saucepan, bring to a boil for 1 minute, and pour warm glaze over hot cake.",
-    "snippet": "1 cup Butter, 1/2 cup Shortening, 3 cups Sugar, 5 Eggs, and 11 more ingredients..."
+    "instructions": "Cream butter, shortening, and sugar until light and fluffy. Add beaten eggs.\n\nCombine flour and baking powder; add to creamed mixture alternately with milk. Stir in the 5 flavor extracts.\n\nPour batter into a greased and floured 10-inch tube pan. Bake at 325°F for about 1 1/2 hours until a toothpick comes out clean.\n\nPrepare glaze: combine sugar, water, and extracts in a saucepan, bring to a boil, and stir until sugar is melted. Pour warm glaze over hot cake. Allow cake to cool in pan before turning out.",
+    "snippet": "1 cup Butter, 1/2 cup Shortening, 3 cups Sugar, 5 Eggs, and 15 more ingredients..."
   },
   {
     "id": "garys-lmnt-like-electrolyte-mix",
@@ -761,7 +824,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 tsp. Ginger",
       "Sugar (for rolling)"
     ],
-    "instructions": "Cream shortening and sugar; beat in egg and molasses.\n\nCombine flour, salt, baking soda, cinnamon, and ginger; blend into creamed mixture to form a soft dough.\n\nShape dough into 1-inch balls and roll generously in sugar.\n\nPlace on ungreased cookie sheets 2 inches apart. Bake at 350°F for 12-15 minutes until crinkled and set.",
+    "instructions": "Cream shortening and sugar; beat in egg and molasses.\n\nCombine flour, salt, baking soda, cinnamon, and ginger; blend into creamed mixture to form a soft dough.\n\nShape dough into 1-inch balls and roll generously in sugar.\n\nPlace on ungreased cookie sheets 2 inches apart. Bake at 350°F for 10-12 minutes (up to 15 minutes) until crinkled and set.",
     "snippet": "2/3 cup Shortening, 1 cup Sugar, 1 Egg, 4 Tbsp. Molasses, and 6 more ingredients..."
   },
   {
@@ -802,12 +865,13 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup Milk",
       "1 cup All Purpose Flour",
       "1 cup Cake Flour",
+      "1 cup Gumdrops (chopped)",
       "2 tsp. Baking Powder",
       "1 tsp. Vanilla",
-      "Salt"
+      "1/2 tsp. Salt"
     ],
-    "instructions": "Preheat oven to 350°F. Grease and flour a loaf or tube pan.\n\nCream butter and sugar until light and fluffy. Beat in eggs one at a time, then vanilla. Stir together all purpose flour, cake flour, baking powder and salt; add to creamed mixture alternately with milk. Fold in chopped gumdrops that have been tossed in a little flour so they do not sink.\n\nSpoon batter into pan. Bake 350 50-60 mins, until a toothpick comes out clean. Cool in pan 10 minutes before turning out.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
-    "snippet": "1/2 cup Butter, 2 Eggs, 1 cup White Sugar, 1/2 cup Milk, and 5 more ingredients..."
+    "instructions": "Preheat oven to 350°F. Grease and flour a loaf or tube pan.\n\nCream butter and sugar until light and fluffy. Beat in eggs one at a time, then vanilla. Stir together all purpose flour, cake flour, baking powder, and 1/2 tsp. salt; add to creamed mixture alternately with milk. Fold in chopped gumdrops (tossed in a little flour so they do not sink; omit black licorice gumdrops if desired).\n\nSpoon batter into pan. Bake at 350°F for 50-60 minutes (about 1 hour), until a toothpick comes out clean. Cool in pan 10 minutes before turning out.\n\nNote: Mixing steps and estimated salt (1/2 tsp.) were added from classic similar recipes; the original recipe listed only the baking details.",
+    "snippet": "1/2 cup Butter, 2 Eggs, 1 cup White Sugar, 1/2 cup Milk, and 6 more ingredients..."
   },
   {
     "id": "gyu-dare-dipping-sauce-and-marinade",
@@ -845,6 +909,24 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "2/3 cup Milk, 4 tsp. Sugar, 2 tsp. Shortening, 2/3 cup Water, and 5 more ingredients..."
   },
   {
+    "id": "hot-milk-cake",
+    "title": "Hot Milk Cake",
+    "filename": "Hot Milk Cake.html",
+    "category": "Cakes",
+    "source": "Mum",
+    "ingredients": [
+      "1 cup White Sugar",
+      "1 cup Flour",
+      "2 Eggs",
+      "2 tsp. Baking Powder",
+      "1 tsp. Vanilla",
+      "1/2 cup Milk",
+      "3 Tbsp. Butter"
+    ],
+    "instructions": "Grease and flour an 8-inch or 9-inch cake pan (square or round).\n\nHeat butter and milk together until butter melts. Beat eggs well and gradually add sugar, then stir in flour and baking powder. Add hot butter and milk mixture and stir in 1 tsp. vanilla at the end until smooth.\n\nPour into prepared pan and bake at 425°F for 15 minutes (original card; or 350°F for 25-30 minutes for a standard 8- or 9-inch pan) until a toothpick inserted in the center comes out clean.\n\nNote: Also used as the cake base in Trifle.",
+    "snippet": "1 cup White Sugar, 1 cup Flour, 2 Eggs, 2 tsp. Baking Powder, and 3 more ingredients..."
+  },
+  {
     "id": "ice-box-cookies",
     "title": "Ice Box Cookies",
     "filename": "Ice Box Cookies.html",
@@ -862,7 +944,7 @@ window.__RECIPES_FALLBACK__ = [
       "Optional: Nuts, Citron, or Cherries",
       "Optional: Sprinkles for topping"
     ],
-    "instructions": "Cream butter and brown sugar; add eggs and beat well. Stir in flavoring.\n\nAdd dry ingredients a little at a time until dough is well mixed. Optional nuts, citron, or candied cherries may be folded in.\n\nForm dough into rolls and wrap tightly in wax paper. Freeze or chill in refrigerator until stiff.\n\nSlice rolls thinly with a sharp knife and place on ungreased baking sheets. May be topped with colorful sprinkles.\n\nBake at 350°F for 10-12 minutes. A grandchildren favourite!",
+    "instructions": "Cream butter and brown sugar; add eggs and beat well. Stir in flavoring.\n\nAdd dry ingredients a little at a time until dough is well mixed. Optional nuts, citron, or candied cherries may be folded in.\n\nForm dough into rolls and wrap tightly in wax paper. Freeze or chill in refrigerator until stiff.\n\nSlice rolls thinly with a sharp knife and place on ungreased baking sheets. May be topped with colorful sprinkles.\n\nBake at 350°F for 10-12 minutes. A grandchildren favourite!\n\nChristmas variation (from handwritten card): Use cherries, nuts, and almond flavoring.",
     "snippet": "2 cups Brown Sugar, 1 cup Butter, 2 Eggs, 3 1/2 cups Flour, and 6 more ingredients..."
   },
   {
@@ -913,6 +995,28 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 cup Flour, 1/2 cup Butter, 1/4 cup Powdered Sugar, 2 Eggs, and 5 more ingredients..."
   },
   {
+    "id": "lemon-bread",
+    "title": "Lemon Bread",
+    "filename": "Lemon Bread.html",
+    "category": "Breads",
+    "source": "Mum",
+    "ingredients": [
+      "--- Bread ---",
+      "6 Tbsp. Butter or Margarine",
+      "2 Eggs",
+      "1/2 cup Milk",
+      "1 cup Sugar",
+      "1 1/2 cups Flour",
+      "1 1/2 tsp. Baking Powder",
+      "Grated Rind of One Lemon",
+      "--- Glaze ---",
+      "Juice of One Lemon",
+      "1/2 cup Sugar"
+    ],
+    "instructions": "Mix bread ingredients in the order given. Bake 1 hour in an 8x5-inch loaf pan at 350°F.\n\nWhen taken from the oven, cover hot loaf with the juice of one lemon and 1/2 cup sugar mixed together.",
+    "snippet": "6 Tbsp. Butter or Margarine, 2 Eggs, 1/2 cup Milk, 1 cup Sugar, and 5 more ingredients..."
+  },
+  {
     "id": "magic-chocolate-toffee-bars",
     "title": "Magic Chocolate Toffee Bars",
     "filename": "Magic Chocolate Toffee Bars.html",
@@ -959,18 +1063,18 @@ window.__RECIPES_FALLBACK__ = [
     "ingredients": [
       "--- Crust & Filling ---",
       "1 Unbaked 9-inch Pie Shell",
-      "2 cups Water",
-      "1 1/2 cups Sugar",
-      "1 1/2 tsp. Cream of Tartar",
-      "25 Ritz Crackers (coarsely broken)",
-      "1/2 tsp. Cinnamon",
+      "2 cups Apple Juice",
+      "1 cup White Sugar",
+      "1 tsp. Cream of Tartar",
+      "1/4 tsp. Cinnamon",
+      "22 Ritz Wafers",
       "--- Topping ---",
       "1/3 cup Butter",
       "1/3 cup Sugar",
       "3/4 cup Flour"
     ],
-    "instructions": "Combine apple juice, sugar, cream of tartar, and cinnamon in a saucepan. Stir and bring to a rolling boil.\n\nDrop in Ritz crackers one by one. Do not stir! Boil gently for 2 minutes.\n\nPour cracker and syrup mixture carefully into unbaked pie shell.\n\nCombine topping ingredients (butter, sugar, flour) with a fork until crumbly; sprinkle evenly over pie.\n\nBake at 450°F for 10-15 minutes or until pastry is golden brown and cooked through.",
-    "snippet": "1 Unbaked 9-inch Pie Shell, 2 cups Water, 1 1/2 cups Sugar, 1 1/2 tsp. Cream of Tartar, and 5 more ingredients..."
+    "instructions": "Combine apple juice, sugar, cream of tartar, and cinnamon in a saucepan. Stir and bring to a rolling boil.\n\nDrop in Ritz wafers. Do not stir! Boil gently for 2 minutes.\n\nPour wafer and syrup mixture carefully into unbaked pie shell.\n\nCombine topping ingredients (butter, sugar, flour) with a fork until crumbly; sprinkle evenly over pie.\n\nBake at 450°F (\"hot oven\") for 10-15 minutes or until pastry is golden brown and cooked through.",
+    "snippet": "1 Unbaked 9-inch Pie Shell, 2 cups Apple Juice, 1 cup White Sugar, 1 tsp. Cream of Tartar, and 5 more ingredients..."
   },
   {
     "id": "monster-cookies",
@@ -1026,15 +1130,15 @@ window.__RECIPES_FALLBACK__ = [
     "ingredients": [
       "1 cup Butter",
       "1 cup Sugar",
-      "2 cups Flour",
+      "2 cups Sifted Flour",
       "1 tsp. Baking Powder",
       "1/2 cup Milk",
       "1 tsp. Vanilla",
       "1 tsp. Lemon",
       "3 Eggs"
     ],
-    "instructions": "Cream butter and sugar. Add flour, baking powder, milk, vanilla and lemon. Beat 2 mins. add 3 eggs beat 2 mins. bake 350 for about 60 mins.",
-    "snippet": "1 cup Butter, 1 cup Sugar, 2 cups Flour, 1 tsp. Baking Powder, and 4 more ingredients..."
+    "instructions": "Cream butter and sugar together. Add sifted flour, baking powder, milk, vanilla, and lemon. Beat 2 minutes, add 3 eggs, and beat 2 minutes more. Bake at 350°F for about 60 minutes.",
+    "snippet": "1 cup Butter, 1 cup Sugar, 2 cups Sifted Flour, 1 tsp. Baking Powder, and 4 more ingredients..."
   },
   {
     "id": "mum-s-chocolate-chip-cookies",
@@ -1099,6 +1203,29 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Heat molasses to boiling point (1 min in microwave). Add shortening, then add remaining ingredients. Chill dough until firm.\n\nRoll into 1 inch balls and place on an ungreased cookie sheet. Bake 350-375°F for about 10-12 mins.\n\nNote: Remaining steps were added from classic similar recipes.",
     "snippet": "1 cup Shortening, 1 cup Molasses, 1 cup Brown Sugar, 1/2 cup White Sugar, and 6 more ingredients..."
+  },
+  {
+    "id": "neapolitan-square",
+    "title": "Neapolitan Square",
+    "filename": "Neapolitan Square.html",
+    "category": "Squares & Bars",
+    "source": "Mum",
+    "ingredients": [
+      "--- Bottom Layer ---",
+      "1 1/4 cups Graham Wafer Crumbs",
+      "1/2 cup Melted Butter",
+      "1/2 cup Packed Brown Sugar",
+      "1/3 cup Flour",
+      "--- Middle Layer ---",
+      "2 cups Medium Grind Coconut",
+      "1 tin Sweetened Condensed Milk",
+      "--- Icing ---",
+      "2 cups Icing Sugar",
+      "4 Tbsp. Butter",
+      "3 Tbsp. Juice from Maraschino Cherries"
+    ],
+    "instructions": "Bottom Layer: Combine graham wafer crumbs, melted butter, packed brown sugar, and flour. Press lightly into a 9x9-inch pan. Bake at 350°F for 10 minutes.\n\nMiddle Layer: Mix medium grind coconut and sweetened condensed milk. Spread over bottom layer and bake at 350°F for 20 minutes. Cool completely.\n\nIcing: Cream icing sugar, butter, and maraschino cherry juice together until smooth and spread over cooled squares.",
+    "snippet": "1 1/4 cups Graham Wafer Crumbs, 1/2 cup Melted Butter, 1/2 cup Packed Brown Sugar, 1/3 cup Flour, and 5 more ingredients..."
   },
   {
     "id": "never-fail-pastry",
@@ -1168,7 +1295,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 cup White Sugar",
       "2 Tbsp. Corn Starch"
     ],
-    "instructions": "Orange Filling: Cook orange juice, water, sugar and corn starch until thick. Add butter.\n\nAlternate Rhubarb Filling: Combine rhubarb, water, sugar, and corn starch in a saucepan. Heat on stove, stirring, until rhubarb is soft and mixture has thickened.\n\nAssembly: Mix sugar, flour, baking powder, salt, coconut and butter together. Place half the mixture in a 9x11 pan. Cover with desired filling (orange or rhubarb). Top with the rest of the crumb mixture. Bake at 375°F for 30 minutes.",
+    "instructions": "Orange Filling: Cook orange juice, water, sugar and corn starch until thick. Add butter and cool.\n\nAlternate Rhubarb Filling: Combine rhubarb, water, sugar, and corn starch in a saucepan. Heat on stove, stirring, until rhubarb is soft and mixture has thickened. Cool.\n\nAssembly: Mix sugar, flour, baking powder, salt, coconut and butter together. Place half the mixture in a 9x11 pan. Cover with desired filling (orange or rhubarb). Top with the rest of the crumb mixture. Bake at 375°F for 30 minutes.\n\nMicrowave Rhubarb Variation (from handwritten card): Combine 2 cups uncooked rhubarb, 2 Tbsp. corn starch, and 3/4 cup sugar (plus water if needed) and cook in the microwave for the filling.",
     "snippet": "3/4 cup Sugar, 2 cups Flour, 1 tsp. Baking Powder, 1/2 tsp. Salt, and 11 more ingredients..."
   },
   {
@@ -1228,12 +1355,65 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "2/3 cup Peanut Butter, 1/2 cup Shortening, 2/3 cup lightly packed Brown Sugar, 1/2 cup White Sugar, and 4 more ingredients..."
   },
   {
+    "id": "peppermint-pie",
+    "title": "Peppermint Pie",
+    "filename": "Peppermint Pie.html",
+    "category": "Pies & Tarts",
+    "source": "Mum",
+    "ingredients": [
+      "--- Filling ---",
+      "1 Baked Pie Shell (see Never Fail Pastry)",
+      "1/2 cup Crushed Peppermint Pieces",
+      "1/4 cup Cold Water",
+      "1 envelope (1 Tbsp.) Unflavored Gelatin",
+      "2 Egg Yolks (beaten)",
+      "1 1/4 cups Milk",
+      "1/2 cup Cream (whipped)",
+      "Few drops Red Food Coloring",
+      "2 Egg Whites",
+      "1/8 tsp. Salt",
+      "1/4 cup Sugar",
+      "--- Chocolate Topping ---",
+      "6 Tbsp. Butter",
+      "6 Tbsp. Icing Sugar",
+      "1 1/2 squares (1 1/2 oz.) Chocolate",
+      "1 Egg Yolk"
+    ],
+    "instructions": "Put gelatin in blender (or mini chopper), add cold water, and let stand until gelatin is moistened. Cook beaten egg yolks and milk over low heat, stirring constantly, until mixture thickens slightly.\n\nPour hot yolk mixture over gelatin mixture and beat about 1 minute. Add crushed peppermint candy and beat until candy is dissolved, about 1 minute. Empty into a bowl and chill slightly until thickened, then fold in whipped cream and a few drops of red food coloring.\n\nBeat egg whites until soft peaks form; gradually add sugar and salt. Fold into gelatin mixture. Spoon into baked pie shell (see Never Fail Pastry) and chill several hours until firm.\n\nTopping: When ready to serve, mix 6 Tbsp. butter, 6 Tbsp. icing sugar, 1 1/2 squares (1 1/2 oz.) chocolate (melted), and 1 egg yolk. Spread over chilled pie.\n\nNote (from handwritten card): This is a blender recipe, but Mum notes: 'I would use your mini chopper.'",
+    "snippet": "1 Baked Pie Shell, 1/2 cup Crushed Peppermint Pieces, 1/4 cup Cold Water, 1 envelope, and 11 more ingredients..."
+  },
+  {
+    "id": "phorby-pirohy",
+    "title": "Phorby (Pirohy)",
+    "filename": "Phorby (Pirohy).html",
+    "category": "Main Dishes",
+    "source": "Mum",
+    "ingredients": [
+      "--- Filling ---",
+      "6 or 7 medium Potatoes",
+      "1 lb. Cheddar Cheese",
+      "1 medium Onion (chopped)",
+      "Salt to taste",
+      "Butter (as needed for frying onion)",
+      "--- Dough ---",
+      "4 cups Flour",
+      "1 Egg",
+      "1 tsp. Salt",
+      "Water (as needed)",
+      "--- Topping ---",
+      "Butter (as needed, fried/melted for serving)"
+    ],
+    "instructions": "Filling: Boil potatoes, cut cheddar cheese fine, and fry onion in butter. As soon as potatoes are boiled, drain and put cheddar cheese and fried onion into hot potatoes so the cheese melts. Mash well and let cool.\n\nDough & Assembly: Mix flour, egg, salt, and water together and knead, adding water gradually as needed (exact amount varies) and flour until you have a smooth dough. Roll dough out a piece at a time and cut circles with a small glass. Put potato and cheese filling in each circle, fold over, and seal.\n\nCooking: Drop into boiling water and cook until they rise to the top of the water. Take out and rinse with clean water. Put into a bowl and pour fried butter all over (amount depends on how many you are cooking).\n\nNote: Also known as perogy / pirohy / petahaus.",
+    "snippet": "6 or 7 medium Potatoes, 1 lb. Cheddar Cheese, 1 medium Onion, Salt to taste, and 6 more ingredients..."
+  },
+  {
     "id": "prize-ginger-bread",
     "title": "Prize Ginger Bread",
     "filename": "Prize Ginger Bread.html",
     "category": "Cakes",
     "source": "Mum",
     "ingredients": [
+      "--- Gingerbread ---",
       "1/2 cup Sugar",
       "1 Egg",
       "1 cup Molasses",
@@ -1244,10 +1424,17 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 tsp. Salt",
       "1/2 tsp. Cloves",
       "1 cup Hot Water",
-      "1/2 cup Shortening and Butter Mixed"
+      "1/2 cup Shortening and Butter Mixed",
+      "--- Sweet Sauce ---",
+      "1/2 cup Sugar",
+      "1 Tbsp. Corn Starch",
+      "Few grains Salt",
+      "1 1/4 cups Boiling Water",
+      "2 Tbsp. Butter",
+      "1 tsp. Vanilla"
     ],
-    "instructions": "Cream shortening, butter and sugar. Add egg and molasses. Then dry ingredients. Add hot water last and beat until smooth. Bake in a greased 9x9 pan 350 for about 35 mins.",
-    "snippet": "1/2 cup Sugar, 1 Egg, 1 cup Molasses, 2 1/2 cups Flour, and 7 more ingredients..."
+    "instructions": "Gingerbread: Cream shortening, butter and sugar. Add egg and molasses, then dry ingredients. Add hot water last and beat until smooth. Bake in a greased 9x9-inch square pan at 350°F for 35-40 minutes.\n\nSweet Sauce: Combine sugar, corn starch, and a few grains of salt. Gradually add boiling water, stirring constantly. Cook until thickened, then add butter and vanilla. (Note: Double the sauce recipe for the full gingerbread.)",
+    "snippet": "1/2 cup Sugar, 1 Egg, 1 cup Molasses, 2 1/2 cups Flour, and 13 more ingredients..."
   },
   {
     "id": "pumpkin-bread",
@@ -1401,6 +1588,7 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Muffins",
     "source": "Mum",
     "ingredients": [
+      "--- Muffins ---",
       "1/2 cup plus 2 Tbsp. packed Brown Sugar",
       "1/4 cup melted Butter",
       "1 Egg",
@@ -1412,11 +1600,12 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 tsp. Baking Soda",
       "1/2 tsp. Baking Powder",
       "1/4 tsp. Salt",
-      "Topping: 1 Tbsp. melted Butter",
-      "Topping: 1/4 cup Sugar",
-      "Topping: 3/4 tsp. Cinnamon"
+      "--- Topping ---",
+      "1 Tbsp. melted Butter",
+      "1/4 cup Sugar",
+      "3/4 tsp. Cinnamon"
     ],
-    "instructions": "In a bowl, combine brown sugar, melted butter, egg, vanilla, and buttermilk. Stir in diced rhubarb and chopped walnuts.\n\nIn a separate bowl, whisk together flour, baking soda, baking powder, and salt. Gently fold into the wet mixture until just moistened.\n\nSpoon batter into greased muffin tins. Brush tops with 1 Tbsp melted butter and sprinkle with cinnamon-sugar topping.\n\nBake at 350°-375°F for about 20 minutes.",
+    "instructions": "In a bowl, combine brown sugar, melted butter, egg, vanilla, and buttermilk. Stir in diced rhubarb and chopped walnuts.\n\nIn a separate bowl, whisk together flour, baking soda, baking powder, and salt. Gently fold into the wet mixture until just moistened.\n\nSpoon batter into greased muffin tins. Brush tops with 1 Tbsp. melted butter and sprinkle with cinnamon-sugar topping.\n\nBake at 375°F for about 20 minutes.\n\nNote (from handwritten card): For a standard muffin pan, about 2 Tbsp. sugar is plenty for the topping.",
     "snippet": "1/2 cup plus 2 Tbsp. packed Brown Sugar, 1/4 cup melted Butter, 1 Egg, 1 tsp. Vanilla, and 10 more ingredients..."
   },
   {
@@ -1431,7 +1620,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 cup Flour",
       "3/4 cup Butter"
     ],
-    "instructions": "Preheat oven to 300°F. Sift corn starch, icing sugar and flour together. Work in butter with your hands until a smooth dough forms.\n\nShape into 1 inch balls and place on an ungreased cookie sheet. Flatten gently with a fork. Bake 300 20 to 25 mins, until pale golden. Cool on the sheet.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "instructions": "Sift cornstarch, icing sugar, and flour; blend together. Blend in butter, mixing until a smooth dough forms.\n\nShape into 1-inch balls and flatten with a lightly floured fork. Bake in a 300°F oven for 20-25 minutes until lightly browned.",
     "snippet": "1/2 cup Corn Starch, 1/2 cup Icing Sugar, 1 cup Flour, 3/4 cup Butter"
   },
   {
@@ -1458,7 +1647,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Snicker Doodle Coffee Cake",
     "filename": "Snicker Doodle Coffee Cake.html",
     "category": "Cakes",
-    "source": "Mum",
+    "source": "Maybelle",
     "ingredients": [
       "1 cup Flour",
       "3/4 cup Sugar",
@@ -1470,8 +1659,28 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup melted Butter",
       "Topping: Cinnamon and Sugar"
     ],
-    "instructions": "Sift together flour, sugar, salt, cinnamon, and baking powder.\n\nWhisk milk, egg, and melted butter; pour into dry ingredients and mix well.\n\nSpread into a greased square baking pan. Sprinkle top generously with cinnamon and sugar.\n\nBake at 400°F for 20 minutes.",
+    "instructions": "Sift together flour, sugar, salt, cinnamon, and baking powder.\n\nBeat milk and egg together, then stir in melted butter and combine with dry ingredients.\n\nPour into a greased square baking pan and sprinkle top with sugar (or cinnamon and sugar).\n\nBake at 400°F for 20 minutes.",
     "snippet": "1 cup Flour, 3/4 cup Sugar, Pinch of Salt, 1/2 tsp. Cinnamon, and 5 more ingredients..."
+  },
+  {
+    "id": "soft-molasses-cookies",
+    "title": "Soft Molasses Cookies",
+    "filename": "Soft Molasses Cookies.html",
+    "category": "Cookies",
+    "source": "Mum",
+    "ingredients": [
+      "1 cup Sugar",
+      "1 cup Melted Shortening",
+      "1 cup Molasses",
+      "1/2 cup Milk",
+      "1/2 tsp. Salt",
+      "2 tsp. Ginger",
+      "2 tsp. Cinnamon",
+      "2 tsp. Baking Soda",
+      "3-4 cups Flour"
+    ],
+    "instructions": "Whisk together sugar, melted (slightly cooled) shortening, molasses, and milk until smooth.\n\nIn a separate bowl, combine flour (3–4 cups), baking soda, 1/2 tsp. salt, ginger, and cinnamon. Gradually stir dry ingredients into the wet mixture until a soft dough forms (chill 30–60 minutes if sticky).\n\nRoll out on a lightly floured surface — don't roll too thin — and cut into cookies. Place on greased or parchment-lined baking sheets.\n\nBake at 350°F for 10-12 minutes, until edges are set (do not overbake). Cool slightly on the pan before transferring to a rack.\n\nNote: Standard mixing steps, estimated salt (1/2 tsp.), and bake time/temperature were added from classic similar recipes; the original card only noted \"Don't roll too thin.\"",
+    "snippet": "1 cup Sugar, 1 cup Melted Shortening, 1 cup Molasses, 1/2 cup Milk, and 5 more ingredients..."
   },
   {
     "id": "spiced-beef",
@@ -1526,7 +1735,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 Egg",
       "1/2 tsp. Vanilla",
       "2 Tbsp. Milk",
-      "1 cup Flour",
+      "1 cup Sifted Flour",
       "1 tsp. Soda",
       "1/2 tsp. Salt",
       "1/2 tsp. Cinnamon",
@@ -1534,7 +1743,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 1/2 cups Oatmeal",
       "1 cup Raisins"
     ],
-    "instructions": "Preheat oven to 350°F. Cream shortening and sugars. Beat in egg, vanilla and milk. Combine flour, soda, salt, cinnamon and nutmeg and stir into the creamed mixture. Stir in oatmeal and raisins.\n\nDrop by spoonfuls onto an ungreased cookie sheet. Bake 350 for 12-15 mins.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
+    "instructions": "Preheat oven to 350°F–375°F. Cream shortening and sugars. Beat in egg, vanilla and milk. Combine sifted flour, soda, salt, cinnamon and nutmeg and stir into the creamed mixture. Stir in oatmeal and raisins.\n\nDrop by spoonfuls onto an ungreased cookie sheet. Bake at 350°F–375°F for 12-15 minutes.\n\nNote: Mixing steps were added from classic similar recipes; the original recipe listed only the baking details.",
     "snippet": "1/2 cup Shortening, 1/2 cup Brown Sugar, 1/2 cup White Sugar, 1 Egg, and 9 more ingredients..."
   },
   {
@@ -1582,6 +1791,23 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 - 10 oz pkg. fresh spinach, 2 tbsp. softened butter, 1/2 cup milk, 1/2 cup flour, and 5 more ingredients..."
   },
   {
+    "id": "sugar-plums",
+    "title": "Sugar Plums",
+    "filename": "Sugar Plums.html",
+    "category": "Desserts",
+    "source": "Mum",
+    "ingredients": [
+      "1 tin Sweetened Condensed Milk",
+      "2 pkgs. Strawberry-flavoured Jell-O (or 1 Strawberry and 1 Lime)",
+      "1 1/2 cups Desiccated Coconut",
+      "1 cup fine Vanilla Wafer Crumbs",
+      "Additional Jell-O powder (for rolling)",
+      "Whole Cloves (for topping)"
+    ],
+    "instructions": "Mix sweetened condensed milk, Jell-O, desiccated coconut, and vanilla wafer crumbs together.\n\nAuthor's Note (two-flavor method): Mix milk, coconut, and wafer crumbs together, divide in half, then add 1 pkg. strawberry Jell-O to one half and 1 pkg. lime Jell-O to the other.\n\nForm into 1-inch balls and roll in extra Jell-O powder. Press a whole clove into the top of each ball. Store in the refrigerator.",
+    "snippet": "1 tin Sweetened Condensed Milk, 2 pkgs. Strawberry-flavoured Jell-O, 1 1/2 cups Desiccated Coconut, 1 cup fine Vanilla Wafer Crumbs, and 2 more ingredients..."
+  },
+  {
     "id": "sunday-spice-cake",
     "title": "Sunday Spice Cake",
     "filename": "Sunday Spice Cake.html",
@@ -1612,18 +1838,20 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Main Dishes",
     "source": "Mum",
     "ingredients": [
-      "2 lbs. Ground Meat",
+      "--- Meatballs ---",
+      "2 lbs. Ground Beef",
       "1 Onion (finely chopped)",
       "Salt and Pepper to taste",
+      "--- Sauce ---",
       "1 cup Ketchup",
       "1 Tbsp. Dry Mustard",
       "3/4 cup Vinegar",
       "3/4 cup Water",
-      "2 Tbsp. Flour",
+      "2 Tbsp. Flour (heaping)",
       "1 1/2 cups Brown Sugar"
     ],
-    "instructions": "Shape ground meat and onion seasoned with salt and pepper into meatballs and place in a baking dish.\n\nIn a bowl, whisk together ketchup, dry mustard, vinegar, water, flour, and brown sugar until smooth to make the sweet and sour sauce.\n\nPour sauce generously over meatballs. Bake uncovered at 350°F for 1 hour.",
-    "snippet": "2 lbs. Ground Meat, 1 Onion, Salt and Pepper to taste, 1 cup Ketchup, and 5 more ingredients..."
+    "instructions": "Combine ground beef, finely chopped onion, salt, and pepper; shape into meatballs (optionally brown briefly in a skillet) and place in a baking dish.\n\nIn a bowl, whisk together ketchup, dry mustard, vinegar, water, heaping tablespoons of flour, and brown sugar until smooth to make the sweet and sour sauce.\n\nPour sauce generously over meatballs. Bake uncovered at 350°F for 40 minutes to 1 hour, basting occasionally, until meatballs are cooked through and sauce is thickened.",
+    "snippet": "2 lbs. Ground Beef, 1 Onion, Salt and Pepper to taste, 1 cup Ketchup, and 5 more ingredients..."
   },
   {
     "id": "tea-biscuits",
@@ -1640,6 +1868,51 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Preheat oven to 425F.\nSift together flour, baking powder, and salt.\nCut in shortening finely with a pastry blender or two knives.\nAdd milk and stir with a fork to make a soft dough.\nTurn dough onto a lightly floured surface and knead gently 8 to 10 times.\nRoll or pat to desired thickness.\nCut with a floured 1 3/4-inch cookie cutter.\nPlace biscuits on an ungreased baking sheet, close together for soft-sided biscuits or about 1 inch apart for crusty-sided biscuits.\nBake in preheated 425F oven for 12 to 15 minutes.\nMakes 20 biscuits.",
     "snippet": "2 cups all purpose flour, 4 teaspoons baking powder, 1 teaspoon salt, 1/2 cup shortening, and 1 more ingredient..."
+  },
+  {
+    "id": "trifle",
+    "title": "Trifle",
+    "filename": "Trifle.html",
+    "category": "Desserts",
+    "source": "Mum",
+    "ingredients": [
+      "--- Hot Milk Cake (Base) ---",
+      "1 cup White Sugar",
+      "1 cup Flour",
+      "2 Eggs",
+      "2 tsp. Baking Powder",
+      "1 tsp. Vanilla",
+      "1/2 cup Milk",
+      "3 Tbsp. Butter",
+      "--- Vanilla Pudding ---",
+      "2 cups Milk",
+      "3/4 cup Sugar",
+      "3 Tbsp. Cornstarch",
+      "1/2 tsp. Salt",
+      "2 tsp. Vanilla",
+      "--- Trifle Assembly ---",
+      "1 pkg. Jell-O",
+      "Fruit / mashed Strawberries (as needed)",
+      "1 cup (1/2 pint) Heavy Cream (whipped, for topping)"
+    ],
+    "instructions": "Hot Milk Cake: Grease and flour an 8-inch or 9-inch pan. Heat 3 Tbsp. butter and 1/2 cup milk together until butter melts. Beat eggs well and gradually add sugar, then stir in flour and baking powder. Add hot butter and milk mixture and stir in 1 tsp. vanilla at the end until smooth. Bake at 425°F for 15 minutes (or 350°F for 25-30 minutes). Cool and cut into squares.\n\nVanilla Pudding: Whisk 3/4 cup sugar, cornstarch, and salt with 2 cups milk until smooth. Cook on the stovetop over medium heat, stirring constantly until thickened (boil gently 1-2 minutes), OR microwave in 2-minute intervals (6-8 minutes total), whisking between intervals until thickened. Stir in 2 tsp. vanilla and cool.\n\nTrifle Assembly: Make up package of Jell-O and allow to partially set. Line a bowl with cake squares and pour Jell-O over the cake. Make layers of cake, Jell-O, vanilla pudding, and fruit as needed (mashed strawberries work well over the cake too). Whip 1 cup (1/2 pint) cream and spread over top.",
+    "snippet": "1 cup White Sugar, 1 cup Flour, 2 Eggs, 2 tsp. Baking Powder, and 11 more ingredients..."
+  },
+  {
+    "id": "vanilla-pudding",
+    "title": "Vanilla Pudding",
+    "filename": "Vanilla Pudding.html",
+    "category": "Desserts",
+    "source": "Mum",
+    "ingredients": [
+      "2 cups Milk",
+      "3/4 cup Sugar",
+      "3 Tbsp. Cornstarch",
+      "1/2 tsp. Salt",
+      "2 tsp. Vanilla"
+    ],
+    "instructions": "Stovetop Method: Whisk sugar, cornstarch, and salt together in a saucepan. Gradually stir in milk until smooth. Cook over medium heat, stirring constantly, until mixture comes to a boil and thickens; boil gently for 1-2 minutes while stirring. Remove from heat and stir in 2 tsp. vanilla. Pour into serving bowls and chill (or layer in Trifle).\n\nMicrowave Method: Whisk sugar, cornstarch, salt, and milk in a microwave-safe bowl until smooth. Microwave on Medium-High to High in 2-minute intervals, whisking well between intervals, for about 6-8 minutes total until thickened and bubbling. Stir in 2 tsp. vanilla and cool.\n\nNote: Standard stovetop and microwave cooking steps were added from classic similar recipes; the original card listed ingredients only.",
+    "snippet": "2 cups Milk, 3/4 cup Sugar, 3 Tbsp. Cornstarch, 1/2 tsp. Salt, and 1 more ingredient..."
   },
   {
     "id": "whipped-scotch-cookies",

@@ -131,6 +131,7 @@
       });
 
       const sortedCategories = Object.keys(categoryCounts).sort();
+      const issuesCount = allRecipes.filter(r => Array.isArray(r.tags) && r.tags.includes('_issues')).length;
 
       categoryFiltersEl.innerHTML = `
         <button type="button" class="filter-btn ${currentCategory === 'ALL' ? 'active' : ''}" data-category="ALL">
@@ -140,7 +141,11 @@
         <button type="button" class="filter-btn ${currentCategory === cat ? 'active' : ''}" data-category="${escapeHtml(cat)}">
           ${escapeHtml(cat)} (${categoryCounts[cat]})
         </button>
-      `).join('');
+      `).join('') + (issuesCount > 0 ? `
+        <button type="button" class="filter-btn filter-btn-issues ${currentCategory === 'TAG:_issues' ? 'active' : ''}" data-category="TAG:_issues">
+          ⚠️ _issues (${issuesCount})
+        </button>
+      ` : '');
 
       categoryFiltersEl.querySelectorAll('.filter-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -157,7 +162,11 @@
       const q = searchQuery.trim().toLowerCase();
 
       let filtered = allRecipes.filter(recipe => {
-        if (currentCategory !== 'ALL' && recipe.category !== currentCategory) {
+        if (currentCategory === 'TAG:_issues') {
+          if (!Array.isArray(recipe.tags) || !recipe.tags.includes('_issues')) {
+            return false;
+          }
+        } else if (currentCategory !== 'ALL' && recipe.category !== currentCategory) {
           return false;
         }
 
@@ -167,8 +176,10 @@
           const matchSource = recipe.source && recipe.source.toLowerCase().includes(q);
           const matchIng = recipe.ingredients && recipe.ingredients.some(ing => ing.toLowerCase().includes(q));
           const matchInst = recipe.instructions && recipe.instructions.toLowerCase().includes(q);
+          const matchTags = Array.isArray(recipe.tags) && recipe.tags.some(t => t.toLowerCase().includes(q));
+          const matchIssues = Array.isArray(recipe.issues) && recipe.issues.some(i => i.toLowerCase().includes(q));
 
-          if (!matchTitle && !matchCat && !matchSource && !matchIng && !matchInst) {
+          if (!matchTitle && !matchCat && !matchSource && !matchIng && !matchInst && !matchTags && !matchIssues) {
             return false;
           }
         }
@@ -210,7 +221,9 @@
       } else if (filtered.length === 0) {
         resultsCountEl.textContent = 'No recipes found';
       } else {
-        const catInfo = currentCategory !== 'ALL' ? ` in ${currentCategory}` : '';
+        const catInfo = currentCategory === 'TAG:_issues'
+          ? ' tagged "_issues"'
+          : (currentCategory !== 'ALL' ? ` in ${currentCategory}` : '');
         const searchInfo = searchQuery ? ` matching "${searchQuery}"` : '';
         resultsCountEl.textContent = `Showing ${filtered.length} of ${allRecipes.length} recipes${catInfo}${searchInfo}`;
       }
@@ -232,11 +245,15 @@
         const count = realIngredients.length;
         const countLabel = count === 1 ? '1 ingredient' : `${count} ingredients`;
         const snippetText = recipe.snippet || realIngredients.slice(0, 3).join(', ');
+        const hasIssues = Array.isArray(recipe.tags) && recipe.tags.includes('_issues');
 
         return `
           <a href="${encodeURI(recipe.filename)}" class="recipe-card-item">
             <div class="card-top">
-              <span class="card-category">${escapeHtml(recipe.category)}</span>
+              <div class="card-badges">
+                <span class="card-category">${escapeHtml(recipe.category)}</span>
+                ${hasIssues ? '<span class="card-tag-issues">⚠️ _issues</span>' : ''}
+              </div>
               <h2 class="card-title">${escapeHtml(recipe.title)}</h2>
               <div class="card-snippet">${escapeHtml(snippetText)}</div>
             </div>
