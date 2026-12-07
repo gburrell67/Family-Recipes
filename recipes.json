@@ -57,6 +57,31 @@
     "snippet": "1 cup White Sugar, 2 cups Brown Sugar, 1/4 lb., 3 Tbsp. Corn Syrup, and 2 more ingredients..."
   },
   {
+    "id": "anticuchos",
+    "title": "Anticuchos",
+    "filename": "Anticuchos.html",
+    "category": "Appetizers",
+    "source": "Peru Delights",
+    "ingredients": [
+      "--- Main & Marinade ---",
+      "1 Heart of Cow or Veal, cleaned and cut into 1 1/2-inch squares (handwritten note: veal is better; or use chicken or beef)",
+      "1/2 cup Ají Panca Paste",
+      "1 Tbsp. Garlic, finely chopped",
+      "1/4 cup Red Wine Vinegar",
+      "1 Tbsp. Dried Oregano",
+      "1/2 cup Vegetable Oil",
+      "Salt (to taste)",
+      "1 tsp. Cumin",
+      "--- Sides ---",
+      "2 Russet Potatoes, boiled, peeled, and cut into thick slices",
+      "2 Peruvian Giant Kernel Corns, boiled and cut into thick slices",
+      "--- To Serve ---",
+      "Ají Amarillo Paste mixed with chopped scallions and salt"
+    ],
+    "instructions": "Prep time: 4 hours | Cook time: 6 minutes | Total time: 4 hours 6 minutes | Serves: 4.\n\n1. Before cutting the heart, clean it thoroughly, removing any veins and sinew. Cut into squares of 1 1/2 inches per side.\n\n2. In a bowl, combine ají panca paste, garlic, red wine vinegar, oregano, vegetable oil, salt, and cumin. Add the heart cubes and marinate for at least 3 hours.\n\n3. Make a brush with fresh corn husks to baste the anticuchos.\n\n4. When ready, thread three or four heart pieces onto bamboo skewers and grill at medium heat, basting with the marinade using the corn husk brush, until cooked through (about 3 minutes each side).\n\n5. Remove from the heat, plate, and serve with boiled potatoes, giant corn, and ají amarillo sauce.\n\nHandwritten Notes: Veal heart is better. Made in August 2020 — very delicious (★★★★).",
+    "snippet": "1 Heart of Cow or Veal, 1/2 cup Ají Panca Paste, 1 Tbsp. Garlic, 1/4 cup Red Wine Vinegar, and 7 more ingredients..."
+  },
+  {
     "id": "apple-crunch",
     "title": "Apple Crunch",
     "filename": "Apple Crunch.html",
@@ -277,6 +302,29 @@
     "snippet": "1 1/4 cups Sugar, 1/2 cup Butter, 2 Eggs, 2 cups Flour, and 5 more ingredients..."
   },
   {
+    "id": "best-guacamole-ever",
+    "title": "Best Guacamole Ever",
+    "filename": "Best Guacamole Ever.html",
+    "category": "Appetizers",
+    "source": "David Vaughan (California Avocado Commission)",
+    "ingredients": [
+      "4 ripe, Fresh California Avocados (seeded and peeled; large ~8 oz. recommended)",
+      "3 Limes (juice only)",
+      "2 medium Tomatoes (chopped)",
+      "1 medium White Onion (chopped fine)",
+      "1/4 tsp. Ground Black Pepper",
+      "1/2 tsp. Salt",
+      "2 cloves Fresh Garlic (minced)",
+      "1/8 tsp. Cumin",
+      "1/8 tsp. Cayenne Pepper",
+      "Pinch of Sugar",
+      "1 Serrano Chile (chopped fine)",
+      "1 bunch Cilantro (chopped)"
+    ],
+    "instructions": "Prep time: 10 minutes | Serves: 8.\n\n1. Place avocados in a bowl and mash with a fork.\n\n2. Immediately mix in remaining ingredients; serve immediately with fresh tortilla chips.\n\nNote: Large avocados are recommended for this recipe (a large avocado averages about 8 ounces). If using smaller or larger avocados, adjust the quantity accordingly.",
+    "snippet": "4 ripe, 3 Limes, 2 medium Tomatoes, 1 medium White Onion, and 8 more ingredients..."
+  },
+  {
     "id": "blue-magic-tart",
     "title": "Blue Magic Tart",
     "filename": "Blue Magic Tart.html",
@@ -389,6 +437,33 @@
     ],
     "instructions": "Preheat oven to 350°F. Lightly grease a 13\" x 9\" baking pan.\n\nArrange cooked, well-drained broccoli evenly across the bottom of the pan and top with the cooked, cut-up chicken.\n\nIn a bowl, whisk together mayonnaise, cream of chicken soup, cheddar cheese soup, lemon juice, curry powder, and black pepper until smooth. Spread evenly over the chicken and broccoli. Sprinkle top with grated Parmesan cheese and paprika.\n\nBake uncovered at 350°F for 30 minutes until hot, bubbly, and lightly golden.\n\nNote: Estimated seasoning amounts and assembly steps were added from classic similar Broccoli Curry Chicken (Chicken Divan) recipes; the original card ('Broccoli Curry Chicken') listed the ingredients, bake time, and pan size.",
     "snippet": "1 Chicken, 2 pkgs. Broccoli, 1 cup Mayonnaise, 1 can Cream of Chicken Soup, and 6 more ingredients..."
+  },
+  {
+    "id": "brown-bread-oatmeal-molasses",
+    "title": "Brown Bread (Oatmeal Molasses)",
+    "filename": "Brown Bread (Oatmeal Molasses).html",
+    "category": "Breads",
+    "source": "Mum (adapted by Patti)",
+    "ingredients": [
+      "--- 2 lb. Breadmaker Loaf ---",
+      "1 1/3 cups Water",
+      "1 cup Rolled Oats",
+      "2 Tbsp. Shortening",
+      "1/3 cup Molasses",
+      "1 1/2 tsp. Salt",
+      "3 cups + 3 Tbsp. Flour",
+      "2 tsp. Yeast",
+      "--- 1 lb. Breadmaker Loaf ---",
+      "2/3 cup Water",
+      "1/2 cup Rolled Oats",
+      "1 Tbsp. Shortening",
+      "2 Tbsp. + 2 tsp. Molasses",
+      "3/4 tsp. Salt",
+      "1 1/2 cups + 1 1/2 Tbsp. Flour",
+      "1 tsp. Yeast"
+    ],
+    "instructions": "Mum's original brown bread recipe, adapted by Patti for a breadmaker. Choose the 2 lb. or 1 lb. loaf section above depending on your breadmaker's loaf size.\n\nAdd all ingredients to your breadmaker pan in the order recommended by your breadmaker's instructions and bake on your breadmaker's standard loaf cycle.",
+    "snippet": "1 1/3 cups Water, 1 cup Rolled Oats, 2 Tbsp. Shortening, 1/3 cup Molasses, and 10 more ingredients..."
   },
   {
     "id": "buffet-chicken",
@@ -736,6 +811,25 @@
     ],
     "instructions": "Mix sugar, corn starch and salt in a saucepan. Add milk. Cook until it begins to thicken. Add egg yolks and beat well. Cook until thick. Remove from heat. Add coconut. Cool. Place in a baked pie shell.\n\nCover with meringue. Bake 425 until meringue is golden brown.\n\nMicrowave Method (from handwritten note): Microwave milk, sugar, corn starch, salt, and coconut on Medium for approx. 3 minutes, 3 times, until thick, adding the egg yolks after the first couple of heatings.",
     "snippet": "3/4 cup Sugar, 3 Tbsp. Corn Starch, 1/2 tsp. Salt, 2 cups Milk, and 5 more ingredients..."
+  },
+  {
+    "id": "cornbread-for-one",
+    "title": "Cornbread For One",
+    "filename": "Cornbread For One.html",
+    "category": "Breads",
+    "source": "Joanie Zisk",
+    "ingredients": [
+      "2 1/2 Tbsp. Salted Butter, melted (1.25 oz.)",
+      "1/4 cup Milk",
+      "1 large Egg",
+      "1/4 cup + 1 Tbsp. Yellow Cornmeal",
+      "1/4 cup All-Purpose Flour",
+      "2 Tbsp. Sugar",
+      "1/4 tsp. Baking Powder",
+      "1/8 tsp. Salt"
+    ],
+    "instructions": "Prep time: 10 mins | Cook time: 20 mins | Total time: 30 mins | Servings: 2.\nEquipment: 5-inch baking dish or 6.5-inch cast iron mini skillet.\n\n1. Heat the oven to 400°F (200°C).\n\n2. In a medium-sized bowl, whisk together the melted butter, milk, and egg until well blended.\n\n3. In a separate bowl, mix together the cornmeal, flour, sugar, baking powder, and salt.\n\n4. Add the cornmeal mixture to the milk mixture and stir just until the flour is moistened.\n\n5. Pour batter into a small greased pan (5-inch baking dish or 6.5-inch cast iron mini skillet) and spread evenly.\n\n6. Bake for 20-25 minutes or until golden brown and a toothpick inserted in the center comes out clean. Serve warm.",
+    "snippet": "2 1/2 Tbsp. Salted Butter, 1/4 cup Milk, 1 large Egg, 1/4 cup + 1 Tbsp. Yellow Cornmeal, and 4 more ingredients..."
   },
   {
     "id": "cream-cheese-biscuits",
@@ -1199,6 +1293,26 @@
     "snippet": "1 cup White Sugar, 1 cup Flour, 2 Eggs, 2 tsp. Baking Powder, and 3 more ingredients..."
   },
   {
+    "id": "hot-spinach-and-artichoke-dip",
+    "title": "Hot Spinach and Artichoke Dip",
+    "filename": "Hot Spinach and Artichoke Dip.html",
+    "category": "Appetizers",
+    "source": "Alton Brown",
+    "ingredients": [
+      "1 cup Thawed, Chopped Frozen Spinach",
+      "1 1/2 cups Thawed, Chopped Frozen Artichoke Hearts",
+      "6 oz. Cream Cheese",
+      "1/4 cup Sour Cream",
+      "1/4 cup Mayonnaise",
+      "1/3 cup Grated Parmesan",
+      "1/2 tsp. Red Pepper Flakes",
+      "1/4 tsp. Salt",
+      "1/4 tsp. Garlic Powder"
+    ],
+    "instructions": "Prep: 10 minutes | Cook: 5 minutes | Total: 15 minutes | Yield: 1 batch.\n\nBoil spinach and artichokes in 1 cup of water until tender and drain. Discard liquid.\n\nHeat cream cheese in microwave for 1 minute or until hot and soft. Stir in rest of ingredients (including the drained spinach and artichokes) and serve hot.",
+    "snippet": "1 cup Thawed, 1 1/2 cups Thawed, 6 oz. Cream Cheese, 1/4 cup Sour Cream, and 5 more ingredients..."
+  },
+  {
     "id": "ice-box-cookies",
     "title": "Ice Box Cookies",
     "filename": "Ice Box Cookies.html",
@@ -1218,6 +1332,72 @@
     ],
     "instructions": "Cream butter and brown sugar; add eggs and beat well. Stir in flavoring.\n\nAdd dry ingredients a little at a time until dough is well mixed. Optional nuts, citron, or candied cherries may be folded in.\n\nForm dough into rolls and wrap tightly in wax paper. Freeze or chill in refrigerator until stiff.\n\nSlice rolls thinly with a sharp knife and place on ungreased baking sheets. May be topped with colorful sprinkles.\n\nBake at 350°F for 10-12 minutes. A grandchildren favourite!\n\nChristmas variation (from handwritten card): Use cherries, nuts, and almond flavoring.",
     "snippet": "2 cups Brown Sugar, 1 cup Butter, 2 Eggs, 3 1/2 cups Flour, and 6 more ingredients..."
+  },
+  {
+    "id": "instant-pot-chicken-biryani",
+    "title": "Instant Pot Chicken Biryani",
+    "filename": "Instant Pot Chicken Biryani.html",
+    "category": "Main Dishes",
+    "source": "Urvashi (TwoSleevers)",
+    "ingredients": [
+      "--- Spices for Tempering (or use 2 tsp. Garam Masala) ---",
+      "2 Tbsp. Ghee or Butter",
+      "1/2 tsp. Cumin Seeds",
+      "1 stick Cinnamon",
+      "4 Whole Cloves",
+      "4 Whole Black Peppercorns",
+      "4 Cardamom Pods",
+      "--- Veggies ---",
+      "1 large Onion, thinly sliced",
+      "2-inch piece Ginger, thinly sliced / minced",
+      "4 cloves Garlic, crushed",
+      "2 Jalapeño Peppers, diced",
+      "1/2 cup Cilantro, chopped",
+      "6-8 sprigs Mint, finely chopped",
+      "--- Chicken and Rice ---",
+      "1 lb. Boneless Skinless Chicken Thighs, cut into bite-size pieces",
+      "1 cup Basmati Rice, rinsed and drained",
+      "1 cup Water",
+      "Kosher Salt, to taste"
+    ],
+    "instructions": "Prep time: 15 minutes | Cook time: 30 minutes | Total time: 45 minutes | Servings: 6.\n\n1. Heat ghee in your Instant Pot and when it's hot, put in all the tempering spices. Once they start to sizzle, put in the thinly sliced onion and cook until it's well-browned and crisp at the edges.\n\n2. Add in the ginger, garlic, and jalapeños and cook for 2-3 minutes.\n\n3. Put in the bite-size chicken pieces and salt.\n\n4. If you're using ready-made garam masala instead of whole spices, add it now (1-2 teaspoons) and mix well.\n\n5. Spread out the chicken and veggie mixture to cover the bottom of your Instant Pot.\n\n6. Sprinkle the chopped cilantro and mint on top of it.\n\n7. Spread the rinsed, drained basmati rice across everything. Do not stir.\n\n8. Pour in the 1 cup water and gently push the rice down so it is covered by the water.\n\n9. Cook on High Pressure for 5 minutes, and let the pressure release naturally for 10 minutes. Then release all remaining pressure.\n\n10. Open and gently mix from the bottom, or serve by scooping up a layer from top to bottom so you get chicken, herbs, and rice in every serving.\n\nTips: Rinse and drain the basmati rice before starting; chop all veggies into separate piles before you begin; ghee gives the best traditional biryani flavor.",
+    "snippet": "2 Tbsp. Ghee or Butter, 1/2 tsp. Cumin Seeds, 1 stick Cinnamon, 4 Whole Cloves, and 12 more ingredients..."
+  },
+  {
+    "id": "instant-pot-lamb-biryani",
+    "title": "Instant Pot Lamb Biryani",
+    "filename": "Instant Pot Lamb Biryani.html",
+    "category": "Main Dishes",
+    "source": "Urvashi (TwoSleevers)",
+    "ingredients": [
+      "--- Marinate Together ---",
+      "1 lb. Lamb Cubes (shoulder or leg, all visible fat removed)",
+      "1/2 cup Full-Fat Greek Yogurt",
+      "1/2 cup Onion, minced",
+      "1/2 cup Cilantro, chopped",
+      "1/4 cup Mint, chopped",
+      "1 Tbsp. Ginger, minced",
+      "1 Tbsp. Garlic, minced",
+      "2 tsp. Garam Masala",
+      "1 tsp. Kosher Salt",
+      "1 tsp. Turmeric",
+      "1/4-1 tsp. Cayenne Pepper (adjust to taste)",
+      "1/4 tsp. Ground Cardamom",
+      "1/4 tsp. Ground Cinnamon",
+      "1/8 tsp. Ground Cloves",
+      "1 Serrano Pepper, minced (adjust to taste)",
+      "--- For the Rice ---",
+      "1 cup Basmati Rice (aged Indian basmati preferred), rinsed",
+      "1/2 tsp. Kosher Salt",
+      "1 cup Water",
+      "--- For the Garnish ---",
+      "1/2 cup Chopped Cilantro",
+      "1 Onion, thinly sliced",
+      "1/4 tsp. Kosher Salt",
+      "1 tsp. Oil"
+    ],
+    "instructions": "Also titled: Kacchi Lamb Dum Biryani.\nPrep time: 20 minutes | Cook time: 15 minutes | Total time: 35 minutes | Servings: 6.\n\n1. First rinse the basmati rice and set it aside so it can soften slightly and absorb some water.\n\n2. In a bowl, combine all marinade ingredients with the lamb cubes.\n\n3. Let the lamb marinate for 30 minutes while the rice rests.\n\n4. Meanwhile, turn your oven to broil and line a baking pan with foil.\n\n5. Thinly slice the garnish onion and separate the slices. Spread on the foil-lined pan, toss with 1/4 tsp. kosher salt and 1 tsp. oil, and mix well.\n\n6. Broil the onions for about 15 minutes, stirring only once or twice, until well browned.\n\n7. Spread the marinated lamb, yogurt, and spice mixture evenly across the bottom of the Instant Pot inner liner.\n\n8. Carefully spread the rinsed rice (with 1/2 tsp. kosher salt) over the meat in a uniform layer.\n\n9. Pour in the 1 cup water and gently push the rice down until submerged under water. Do not mix the lamb and rice together.\n\n10. Cook at High Pressure for 6 minutes and allow pressure to release completely naturally (this approximates traditional \"dum\" steam cooking).\n\n11. Open and garnish with 1/2 cup chopped cilantro and the browned broiled onions.",
+    "snippet": "1 lb. Lamb Cubes, 1/2 cup Full-Fat Greek Yogurt, 1/2 cup Onion, 1/2 cup Cilantro, and 18 more ingredients..."
   },
   {
     "id": "jambalaya",
@@ -1242,6 +1422,43 @@
     ],
     "instructions": "Season and brown chicken in oil (lard or bacon drippings) over medium-high heat. Add sausage to pot and sauté with chicken. Remove both from pot.\n\nFor brown Jambalaya, either add a heaping Tbsp. brown sugar to hot oil and caramelize, make a roux, or use Kitchen Bouquet. For red Jambalaya, add paprika for color.\n\nSauté onions, celery, green pepper, and garlic to the tenderness that you desire. Return chicken and sausage to pot. Add liquid and Joe's Stuff seasoning and bring to a boil.\n\nIf using Kitchen Bouquet for brown Jambalaya, add 1 to 2 Tbsp. For red Jambalaya, add approx. 1/4 cup paprika, and you may want to use 1/2 stock and 1/2 tomato juice or V-8 for your liquid. Add rice and return to a boil. Cover and reduce heat to simmer. Cook for a total of 25 minutes. After 10 minutes of cooking, remove cover and quickly turn rice from top to bottom completely. Add green onions and chopped tomatoes if desired.\n\nNotes (4 Keys):\n- 1 cup raw long grain rice will feed 3 people.\n- 1 cup rice to 1 cup onion, 1/2 cup celery, and 1/2 cup green pepper.\n- 1 cup raw rice to 1 1/4 cups liquid.\n- Overseason to compensate for the rice.\n- Cook for a total of 25 minutes, turning completely after 10 minutes.\n\nIf using an electric stove, reduce cooking time by 3-4 minutes. For seafood Jambalaya, add cooked seafood when rice is turned.\n\nMakes 12 servings. (Handwritten note: Largest pot just fits — cut in half.)",
     "snippet": "1/4 cup Oil, 1 Cooked Chicken, 1 1/2 lbs. Sausage, 4 cups Chopped Onions, and 7 more ingredients..."
+  },
+  {
+    "id": "lamb-kofte-k-fte",
+    "title": "Lamb Kofte (Köfte)",
+    "filename": "Lamb Kofte (Köfte).html",
+    "category": "Main Dishes",
+    "source": "Selin Kiazim (Gozney)",
+    "ingredients": [
+      "--- For the Flatbreads ---",
+      "22 oz. (625 g) Strong Flour",
+      "0.42 oz. (12 g) Fresh Yeast or 0.24 oz. (7 g) sachet Dried Instant Yeast",
+      "1 Tbsp. Extra Virgin Olive Oil",
+      "1 tsp. Fine Salt",
+      "1 tsp. Caster Sugar",
+      "11.5-12 oz. (340-360 ml) approx. Lukewarm Water",
+      "--- For the Köfte ---",
+      "17.63 oz. (500 g) Best Quality Lamb or Mutton Mince (minimum 30% fat)",
+      "1.76 oz. (50 g) Parsley, very finely chopped",
+      "1 small or 1/2 large Onion, very finely chopped",
+      "Fine Salt, to taste",
+      "--- For the Tomato Sauce ---",
+      "3.52 oz. (100 g) Unsalted Butter",
+      "12.34 oz. (350 g) Passata",
+      "1 heaped Tbsp. Tomato Paste",
+      "3 cloves Garlic, finely sliced",
+      "2 pinches Dried Oregano",
+      "2-3 pinches Turkish Chilli Flakes (pul biber)",
+      "Pinch of Sugar",
+      "Small splash Sherry Vinegar",
+      "--- To Finish ---",
+      "Thick Yoghurt",
+      "A little Parsley, chopped",
+      "Sprinkling of Sumac",
+      "2 Tbsp. Brown Butter"
+    ],
+    "instructions": "1. Flatbreads: Add the flour, yeast, oil, salt, and sugar into a mixer and mix on slow speed for 5-10 minutes (gradually adding lukewarm water). Remove from the mixer and roll into a sausage shape.\n\n2. Divide the dough into 3.52 oz. (100 g) pieces, ball them up, put them on a tray, and cover. Leave the dough to proof in the fridge overnight.\n\n3. Köfte: Combine the lamb mince, parsley, and onion in a large bowl and season generously with salt. Using your hands, give the ingredients a really good mix — treat it like kneading dough to activate the protein so the köfte hold their shape. Cook a small test piece to check seasoning.\n\n4. Divide the mix into golf-ball-sized portions. Roll tightly into balls, then pat into oval shapes.\n\n5. Place the patties onto a tray and chill for at least 1 hour before cooking so they firm up.\n\n6. Tomato Sauce: Melt the butter in a pan and add garlic. Cook until it starts to turn golden brown, then add oregano and tomato paste and cook for 1 minute. Add passata and chilli flakes, season with fine sea salt, and cook for approx. 15 minutes until reduced slightly. Finish with sugar, sherry vinegar, and salt to taste; set aside.\n\n7. Load the köfte patties onto a cast iron pan and cook in a Gozney oven at 570°F, turning halfway through. Add the cooked köfte patties to the tomato sauce and set aside.\n\n8. Shape the flatbread dough into rounds and roll out to 6-7 mm thickness. Cook in a Gozney Roccbox or Dome at around 750°F (400°C), flipping to color on both sides.\n\n9. Pop the pan with köftes and tomato sauce back in the oven for 1 minute to reheat.\n\n10. Finish with dollops of thick yoghurt, chopped parsley, sumac, and brown butter. Serve with warm flatbreads and enjoy!",
+    "snippet": "22 oz., 0.42 oz., 1 Tbsp. Extra Virgin Olive Oil, 1 tsp. Fine Salt, and 18 more ingredients..."
   },
   {
     "id": "lemon-bar-cookie-cups",
@@ -2060,6 +2277,33 @@
     ],
     "instructions": "In a bowl, combine brown sugar, melted butter, egg, vanilla, and buttermilk. Stir in diced rhubarb and chopped walnuts.\n\nIn a separate bowl, whisk together flour, baking soda, baking powder, and salt. Gently fold into the wet mixture until just moistened.\n\nSpoon batter into greased muffin tins. Brush tops with 1 Tbsp. melted butter and sprinkle with cinnamon-sugar topping.\n\nBake at 375°F for about 20 minutes.\n\nNote (from handwritten card): For a standard muffin pan, about 2 Tbsp. sugar is plenty for the topping.",
     "snippet": "1/2 cup plus 2 Tbsp. packed Brown Sugar, 1/4 cup melted Butter, 1 Egg, 1 tsp. Vanilla, and 10 more ingredients..."
+  },
+  {
+    "id": "seekh-kebabs",
+    "title": "Seekh Kebabs",
+    "filename": "Seekh Kebabs.html",
+    "category": "Main Dishes",
+    "source": "Gozney",
+    "ingredients": [
+      "35 oz. (1 kg) Fatty Lamb Mince",
+      "2 tsp. Coriander Seeds, toasted and ground",
+      "1.2 tsp. (about 1 1/4 tsp.) Cumin Seeds, toasted and ground",
+      "1.2 tsp. (about 1 1/4 tsp.) Fennel Seeds, toasted and ground",
+      "1.2 tsp. (about 1 1/4 tsp.) Kashmiri Chilli Powder",
+      "1/2 tsp. Turmeric Powder",
+      "2.4 tsp. (about 2 1/2 tsp.) Garam Masala",
+      "3 Green Chillies, finely chopped",
+      "3.6 tsp. (about 1 Tbsp. + 1/2 tsp.) Cheddar Cheese",
+      "3 cloves Garlic, grated",
+      "1-inch piece Ginger, grated",
+      "1 Egg White",
+      "2.4 Tbsp. (about 2 1/2 Tbsp.) Finely Chopped Coriander Leaves",
+      "Salt, to taste",
+      "Melted Butter (for drizzling)",
+      "Freshly Chopped Coriander (for serving)"
+    ],
+    "instructions": "1. Mix all ingredients for the Seekh kebabs well in a large mixing bowl and leave to rest overnight.\n\n2. Using wet hands, press the mixture onto skewers and cook set over a large, deep cast iron pan at 482-536°F (in a Gozney Dome, Roccbox, or hot oven/grill) with 3 fl. oz. of water in the pan to prevent the drippings from burning.\n\n3. Drizzle with melted butter and sprinkle over freshly chopped coriander. Serve immediately.",
+    "snippet": "35 oz., 2 tsp. Coriander Seeds, 1.2 tsp., 1.2 tsp., and 12 more ingredients..."
   },
   {
     "id": "shortbread-cookies",
