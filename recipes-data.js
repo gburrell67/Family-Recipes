@@ -386,6 +386,26 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 1/4 cups, 1 1/4 cups, 1/3 cup, 1/4 cup, and 4 more ingredients..."
   },
   {
+    "id": "carol-s-potato-salad",
+    "title": "Carol's Potato Salad",
+    "filename": "Carol's Potato Salad.html",
+    "category": "Salads",
+    "source": "Carol",
+    "ingredients": [
+      "2 lbs. Red or other Waxy Potatoes (e.g., Yukon Gold)",
+      "1 medium Celery Stalk (finely diced)",
+      "2 Tbsp. Snipped Fresh Chives",
+      "4 Tbsp. Chopped/Minced Parsley",
+      "1 cup Good Mayonnaise (Hellmann's is a good choice)",
+      "3 Tbsp. Cider Vinegar (or to taste — a little tangy)",
+      "2-3 Tbsp. Mustard (honey mustard, or any kind)",
+      "2-3 Tbsp. Green Relish (or to taste)",
+      "Salt and Pepper to taste"
+    ],
+    "instructions": "Serves 6-8.\n\nPlace potatoes in a large pot with enough cold water to cover. Bring to a boil. Reduce heat and simmer, uncovered, until the potatoes are tender when pierced with a fork, 20 to 25 minutes. Drain, peel if desired, and cut into bite-size pieces. In a medium bowl, toss the still-warm potatoes with the celery, chives, and parsley.\n\nWhisk together the rest of the ingredients in a separate bowl. Taste to make sure it is as you want it flavored. You can add a little more of any of the ingredients to make it pleasing to your taste.\n\nWhen all of the dressing is complete, pour it over the potatoes, toss gently to combine, and serve warm, at room temperature, or chilled.\n\nNote: For a bigger group, use a 5-pound bag of potatoes and double the other ingredients to make the dressing.",
+    "snippet": "2 lbs. Red or other Waxy Potatoes, 1 medium Celery Stalk, 2 Tbsp. Snipped Fresh Chives, 4 Tbsp. Chopped/Minced Parsley, and 5 more ingredients..."
+  },
+  {
     "id": "carrot-cake",
     "title": "Carrot Cake",
     "filename": "Carrot Cake.html",
@@ -648,6 +668,27 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Drain Pineapple and mix fruits together. Follow the usual cake method adding fruit last. Line pan with wax paper greased. Let stand overnight and bake 275 for about 3 hours.",
     "snippet": "3/4 cup Butter, 1 cup Sugar, 2 large Eggs, 2 3/4 cups Flour, and 7 more ingredients..."
+  },
+  {
+    "id": "dana-s-pickled-beets",
+    "title": "Dana's Pickled Beets",
+    "filename": "Dana's Pickled Beets.html",
+    "category": "Condiments",
+    "source": "Dana",
+    "ingredients": [
+      "--- Pickling Liquid ---",
+      "4 cups Vinegar",
+      "4 cups Sugar",
+      "2 tsp. Turmeric",
+      "4 tsp. Celery Seed",
+      "4 tsp. Mustard Seed or Mustard Powder",
+      "2 tsp. Cornstarch (corn flour)",
+      "2 Onions (sliced)",
+      "--- Beets ---",
+      "7-8 small Beets (or 4 large; small is better)"
+    ],
+    "instructions": "Pickling Liquid: Combine vinegar, sugar, turmeric, celery seed, mustard seed (or mustard powder), cornstarch (corn flour), and sliced onions in a pot. Boil for 10–15 minutes.\n\nBeets: Wash beets and boil with the skins on for about 1 hour (make sure beets don't get too soft).\n\nAssembly & Storage: Peel the skins and slice the beets, then add them to the hot pickling mixture. Mix and pack into jars. Close jars tightly and place jars upside down until cooled (this helps seal the jar and makes them last longer in the fridge). Enjoy!",
+    "snippet": "4 cups Vinegar, 4 cups Sugar, 2 tsp. Turmeric, 4 tsp. Celery Seed, and 4 more ingredients..."
   },
   {
     "id": "dark-fruit-cake",
@@ -1245,6 +1286,23 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "6 cups Flour, 1 lb. Lard, 1 tsp Salt, 1 Egg, and 2 more ingredients..."
   },
   {
+    "id": "o-quinn-s-apple-crisp",
+    "title": "O'Quinn's Apple Crisp",
+    "filename": "O'Quinn's Apple Crisp.html",
+    "category": "Desserts",
+    "source": "O'Quinn",
+    "ingredients": [
+      "1 1/2 Tbsp. Self-Rising Flour",
+      "2-3 Tbsp. Old-Fashioned Oats",
+      "1 Tbsp. Butter",
+      "2 heaping Tbsp. Brown Sugar",
+      "Sprinkle of Cinnamon",
+      "1 Apple of Choice"
+    ],
+    "instructions": "Blend first 5 ingredients (flour, oats, butter, brown sugar, and cinnamon) until crumbly.\n\nPeel and slice apple into an apple dish and spread crumb mixture over the apple.\n\nPlace in microwave for 2-3 minutes on High.",
+    "snippet": "1 1/2 Tbsp. Self-Rising Flour, 2-3 Tbsp. Old-Fashioned Oats, 1 Tbsp. Butter, 2 heaping Tbsp. Brown Sugar, and 2 more ingredients..."
+  },
+  {
     "id": "orange-rolls",
     "title": "Orange Rolls",
     "filename": "Orange Rolls.html",
@@ -1353,6 +1411,25 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Cream peanut butter, shortening, brown sugar, and white sugar until light. Beat in egg.\n\nCombine flour, baking soda, and salt; blend into creamed mixture.\n\nRoll dough into 1-inch balls and place on baking sheet. Press each ball with the tines of a fork in a criss-cross pattern.\n\nBake at 350°F for 12-15 minutes until lightly browned.",
     "snippet": "2/3 cup Peanut Butter, 1/2 cup Shortening, 2/3 cup lightly packed Brown Sugar, 1/2 cup White Sugar, and 4 more ingredients..."
+  },
+  {
+    "id": "pepper-salad",
+    "title": "Pepper Salad",
+    "filename": "Pepper Salad.html",
+    "category": "Salads",
+    "source": "Dana",
+    "ingredients": [
+      "4 Bell Peppers (mixed colors, chopped into small pieces)",
+      "1 Red Onion (chopped)",
+      "6-8 Garlic Cloves (finely chopped)",
+      "Fresh Parsley (chopped)",
+      "Scallions (chopped)",
+      "1 tsp. Salt",
+      "1 tsp. Pepper",
+      "Oil (enough to cover in jar)"
+    ],
+    "instructions": "Mix peppers, red onion, garlic, fresh parsley, scallions, salt, and pepper together.\n\nPour into a jar and cover with oil. Enjoy!",
+    "snippet": "4 Bell Peppers, 1 Red Onion, 6-8 Garlic Cloves, Fresh Parsley, and 4 more ingredients..."
   },
   {
     "id": "peppermint-pie",
