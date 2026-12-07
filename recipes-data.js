@@ -1142,6 +1142,7 @@ window.__RECIPES_FALLBACK__ = [
     "category": "Breads",
     "source": "Mum",
     "ingredients": [
+      "--- 1/3 Recipe (Makes 1 Loaf; multiply by 3 for full 3-loaf recipe) ---",
       "2/3 cup Milk",
       "4 tsp. Sugar",
       "2 tsp. Shortening",
@@ -1152,7 +1153,7 @@ window.__RECIPES_FALLBACK__ = [
       "3 cups White Flour",
       "1 cup Whole Wheat Flour"
     ],
-    "instructions": "Soak yeast in warm water (8 teaspoons). Add to bread machine (2 lb loaf) or mix by hand.\n\nWarm milk and melt shortening. Mix and knead thoroughly until dough is smooth and elastic. Let rise until doubled in bulk. Punch down, let rise until doubled again, divide into 3 loaves, and let rise once more.\n\nBake in 400°F oven for 30-40 minutes. (To make full recipe, multiply ingredients by 3.)",
+    "instructions": "Note: The ingredients listed above are for 1/3 of the original recipe (makes 1 two-pound loaf). To make the full 3-loaf recipe, multiply all ingredients by 3.\n\nBread Machine Method (1 loaf): Soak yeast in warm water (8 teaspoons), then add all ingredients to the bread machine and run on the 2 lb. loaf cycle.\n\nHand / Oven Method: Warm milk and melt shortening. Soak yeast in warm water. Mix and knead thoroughly until dough is smooth and elastic. Let rise until doubled in bulk. Punch down, let rise until doubled again, shape into 1 loaf (or divide into 3 loaves if making the full 3x recipe), and let rise once more.\n\nBake in a 400°F oven for 30-40 minutes.",
     "snippet": "2/3 cup Milk, 4 tsp. Sugar, 2 tsp. Shortening, 2/3 cup Water, and 5 more ingredients..."
   },
   {
