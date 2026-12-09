@@ -1117,16 +1117,16 @@
     "category": "Beverages",
     "source": "Gary",
     "ingredients": [
-      "45.0 grams Sodium Chloride (Plain Salt)",
-      "45.0 grams Nu-Salt (Potassium Chloride)",
-      "13.5 grams Magnesium Malate (Fine Powder)",
-      "7.2 grams Monk Fruit Extract Powder (Pure 100%)",
-      "144.0 grams True Lemon Bulk Powder",
-      "144.0 grams True Lime Bulk Powder",
-      "45.0 grams Citric Acid"
+      "225.0 g Sodium Chloride (Plain Salt)",
+      "45.0 g Nu-Salt (Potassium Chloride)",
+      "40.5 g Magnesium Malate (Fine Powder)",
+      "7.2 g Monk Fruit Extract Powder (Pure 100%)",
+      "144.0 g True Lemon Bulk Powder",
+      "144.0 g True Lime Bulk Powder",
+      "45.0 g Citric Acid"
     ],
-    "instructions": "Combine all ingredients in a large, clean, dry container and whisk or shake vigorously until the powders are completely uniform.\nStore tightly sealed in an airtight jar with a silica gel packet to prevent moisture clumping.\nTotal batch weight: 443.7 grams.\nSingle serving dosage: 4.93 grams per serving.",
-    "snippet": "45.0 grams Sodium Chloride, 45.0 grams Nu-Salt, 13.5 grams Magnesium Malate, 7.2 grams Monk Fruit Extract Powder, and 3 more ingredients..."
+    "instructions": "Mix all ingredients thoroughly in a dry container. Store in an airtight jar with a silica gel packet, shaking lightly before each use.\n\n- Total batch weight: 650.7 g (90 servings)\n- Single serving (7.23 g): ~983 mg sodium, ~262 mg potassium, ~60 mg magnesium",
+    "snippet": "225.0 g Sodium Chloride, 45.0 g Nu-Salt, 40.5 g Magnesium Malate, 7.2 g Monk Fruit Extract Powder, and 3 more ingredients..."
   },
   {
     "id": "ginger-crinkles",
