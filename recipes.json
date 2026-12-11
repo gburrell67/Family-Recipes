@@ -1699,6 +1699,24 @@
     "snippet": "1 cup Butter, 1 cup Sugar, 2 cups Sifted Flour, 1 tsp. Baking Powder, and 4 more ingredients..."
   },
   {
+    "id": "mum-s-baked-beans",
+    "title": "Mum's Baked Beans",
+    "filename": "Mum's Baked Beans.html",
+    "category": "Main Dishes",
+    "source": "Mum",
+    "ingredients": [
+      "1 lb Small White Beans (Navy or Great Northern)",
+      "Water, for soaking and cooking",
+      "1 cup Light Brown Sugar (Canadian golden/yellow brown sugar)",
+      "1 tsp. Dry Mustard",
+      "Pinch (1/8 tsp.) Baking Soda",
+      "1 to 1 1/2 tsp. Salt (adjust to taste before baking)",
+      "1-2 Bone-In Pork Chops or Country-Style Pork Ribs"
+    ],
+    "instructions": "Soak: Place the beans in a large bowl and cover with 2-3 inches of water. Soak overnight, then drain and rinse well.\n\nFirst Pressure Cook: Put the beans in a stovetop pressure cooker and cover with about 1 inch of water. Lock the lid, bring to pressure over medium-high heat, and once the jiggler rocks steadily, lower heat to maintain a gentle jiggle and cook for 5-6 minutes. Turn off the heat and let the pressure drop naturally.\n\nSeason & Top Up: Open the cooker and dump the light brown sugar, dry mustard, pinch of baking soda, and salt right on top of the beans — no stirring needed. Set the pork chops or country-style ribs on top and add extra water to reach about 1/2 to 1 inch above the beans.\n\nSecond Pressure Cook: Lock the lid and bring back up to pressure over medium heat. As soon as the weight starts to jiggle, turn off the heat immediately and let the pressure drop naturally.\n\nBake: Transfer everything to a bean crock (or covered baking dish). Taste and adjust salt if needed. Cover and bake at 350°F for about 1 hour, checking partway through and adding extra water if needed.\n\nServe hot with Mum's Brown Bread.",
+    "snippet": "1 lb Small White Beans (Navy or Great Northern), Water, for soaking and cooking, 1 cup Light Brown Sugar (Canadian golden/yellow brown sugar), 1 tsp. Dry Mustard, and 3 more ingredients..."
+  },
+  {
     "id": "mum-s-chocolate-chip-cookies",
     "title": "Mum's Chocolate Chip Cookies",
     "filename": "Mum's Chocolate Chip Cookies.html",
