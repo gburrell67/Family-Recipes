@@ -523,7 +523,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Cape Breton Oatcakes",
     "filename": "Cape Breton Oatcakes.html",
     "category": "Cookies",
-    "source": "Family Recipe",
+    "source": "Gary",
     "ingredients": [
       "1 1/4 cups (113g) Old-Fashioned Rolled Oats",
       "1 1/4 cups (150g) All-Purpose Flour",
@@ -542,7 +542,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Carol's Potato Salad",
     "filename": "Carol's Potato Salad.html",
     "category": "Salads",
-    "source": "Carol",
+    "source": "Carol Campi",
     "ingredients": [
       "2 lbs. Red or other Waxy Potatoes (e.g., Yukon Gold)",
       "1 medium Celery Stalk (finely diced)",
@@ -1020,7 +1020,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Donairs",
     "filename": "Donairs.html",
     "category": "Main Dishes",
-    "source": "Mum",
+    "source": "Patti",
     "ingredients": [
       "--- Donairs ---",
       "5 lb. Ground Beef (Hamburg)",
@@ -1246,7 +1246,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Gyu Dare Dipping Sauce and Marinade",
     "filename": "Gyu Dare Dipping Sauce and Marinade.html",
     "category": "Condiments",
-    "source": "Family Recipe",
+    "source": "Gary",
     "ingredients": [
       "3/4 cup soy sauce",
       "1/2 cup sake",
@@ -2053,7 +2053,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Peppermint Pie",
     "filename": "Peppermint Pie.html",
     "category": "Pies & Tarts",
-    "source": "Mum",
+    "source": "Debbie",
     "ingredients": [
       "--- Filling ---",
       "1 Baked Pie Shell (see Never Fail Pastry)",
@@ -2081,7 +2081,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Phorby (Pirohy)",
     "filename": "Phorby (Pirohy).html",
     "category": "Main Dishes",
-    "source": "Mum",
+    "source": "Dad",
     "ingredients": [
       "--- Filling ---",
       "6 or 7 medium Potatoes",
@@ -2457,7 +2457,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Spiced Beef",
     "filename": "Spiced Beef.html",
     "category": "Main Dishes",
-    "source": "Mum",
+    "source": "Dad",
     "ingredients": [
       "7 or 8 lbs. Point Brisket",
       "5 Tbsp. Salt (reduce by the weight/amount of Pink Curing Salt #1 used)",
