@@ -669,6 +669,26 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 bunch Nappa / Chinese Cabbage, 1 bunch Green Onions, 1 pkg. Mr. Noodle, 1/2 pkg. Sliced Almonds, and 4 more ingredients..."
   },
   {
+    "id": "chocolate-chewy-nut-squares",
+    "title": "Chocolate Chewy Nut Squares",
+    "filename": "Chocolate Chewy Nut Squares.html",
+    "category": "Squares & Bars",
+    "source": "Nana",
+    "ingredients": [
+      "1/2 cup Margarine",
+      "2 cups Brown Sugar",
+      "2 Eggs",
+      "2 tsp. Baking Powder",
+      "1 1/2 cups Flour",
+      "1 tsp. Salt",
+      "1 tsp. Vanilla",
+      "6 oz. pkg. Chocolate Chips",
+      "1 cup Walnuts"
+    ],
+    "instructions": "Cream margarine and brown sugar together. Beat in eggs and vanilla. Stir in flour, baking powder, and salt until combined, then fold in chocolate chips and walnuts. Spread evenly into a greased 9x13 inch pan.\n\nBake in 9x13 inch pan at 350°F for 35 to 40 minutes.\n\nNote: Mixing steps were added from classic similar recipes; the original cookbook entry (Doris Patterson) listed only the baking details.",
+    "snippet": "1/2 cup Margarine, 2 cups Brown Sugar, 2 Eggs, 2 tsp. Baking Powder, and 5 more ingredients..."
+  },
+  {
     "id": "chocolate-snowballs",
     "title": "Chocolate Snowballs",
     "filename": "Chocolate Snowballs.html",
@@ -1313,6 +1333,24 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 cup Thawed, 1 1/2 cups Thawed, 6 oz. Cream Cheese, 1/4 cup Sour Cream, and 5 more ingredients..."
   },
   {
+    "id": "hot-water-sponge-cake",
+    "title": "Hot Water Sponge Cake",
+    "filename": "Hot Water Sponge Cake.html",
+    "category": "Cakes",
+    "source": "Nana",
+    "ingredients": [
+      "2 Eggs",
+      "1 cup White Sugar",
+      "1 cup Flour",
+      "1 tsp. Baking Powder",
+      "Pinch of Salt",
+      "1/2 cup Boiling Water",
+      "Vanilla, Lemon or Almond Flavouring"
+    ],
+    "instructions": "Beat eggs until light and fluffy. Slowly add white sugar to eggs. Sift flour, baking powder and salt together; add to egg mixture. Mix well. Add boiling water and beat. Flavour with vanilla, lemon or almond flavouring.\n\nBake in ungreased tube pan for 35 minutes at 350°F.",
+    "snippet": "2 Eggs, 1 cup White Sugar, 1 cup Flour, 1 tsp. Baking Powder, and 3 more ingredients..."
+  },
+  {
     "id": "ice-box-cookies",
     "title": "Ice Box Cookies",
     "filename": "Ice Box Cookies.html",
@@ -1528,6 +1566,23 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Mix bread ingredients in the order given. Bake 1 hour in an 8x5-inch loaf pan at 350°F.\n\nWhen taken from the oven, cover hot loaf with the juice of one lemon and 1/2 cup sugar mixed together.",
     "snippet": "6 Tbsp. Butter or Margarine, 2 Eggs, 1/2 cup Milk, 1 cup Sugar, and 5 more ingredients..."
+  },
+  {
+    "id": "lime-jello-salad",
+    "title": "Lime Jello Salad",
+    "filename": "Lime Jello Salad.html",
+    "category": "Salads",
+    "source": "Nana",
+    "ingredients": [
+      "1 tub Creamed Cottage Cheese",
+      "1 pkg. Lime Jello",
+      "1 pkg. Lemon Jello",
+      "2 cups Boiling Water",
+      "1 can Crushed Pineapple and Juice",
+      "1 cup Miracle Whip"
+    ],
+    "instructions": "Mix Jello and boiling water together. When Jello starts to set, add cottage cheese, crushed pineapple and juice, and Miracle Whip. Mix thoroughly and allow to set.\n\nNote: From Doris Patterson. The original cookbook entry listed the crushed pineapple and juice in the ingredients without repeating it in the method; stir it in with the cottage cheese and Miracle Whip (or right after dissolving the Jello to help cool it).",
+    "snippet": "1 tub Creamed Cottage Cheese, 1 pkg. Lime Jello, 1 pkg. Lemon Jello, 2 cups Boiling Water, and 2 more ingredients..."
   },
   {
     "id": "magic-chocolate-toffee-bars",
@@ -2546,6 +2601,33 @@ window.__RECIPES_FALLBACK__ = [
     ],
     "instructions": "Preheat oven to 375°F. Grease and flour two layer pans or a 9 x 13 inch pan.\n\nCream 2/3 cup shortening (or softened butter) and 1 1/4 cups sugar until light and fluffy. Beat in eggs one at a time, then stir in molasses.\n\nWhisk together flour, salt, cinnamon, cloves, nutmeg, allspice, baking powder, and baking soda. Add dry ingredients to creamed mixture alternately with the milk (2/3 cup, then 1/2 cup — 1 1/6 cups total), mixing until smooth.\n\nBake as two layers or in a 9 x 13 inch pan at 375°F for 35 minutes, until a toothpick inserted in the center comes out clean.\n\nNote: 2/3 cup shortening and mixing steps were added from the matching heirloom Sunday Spice Cake recipe; the original card omitted the fat and mixing steps.",
     "snippet": "2/3 cup Shortening, 2 1/2 cup Flour, 1 1/4 cup Sugar, 1 tsp. Salt, and 10 more ingredients..."
+  },
+  {
+    "id": "sunflower-cookies",
+    "title": "Sunflower Cookies",
+    "filename": "Sunflower Cookies.html",
+    "category": "Cookies",
+    "source": "Nana",
+    "ingredients": [
+      "1 cup Margarine",
+      "1 1/4 cups Brown Sugar",
+      "1 1/4 cups White Sugar",
+      "2 tsp. Salt",
+      "2 Eggs",
+      "1 tsp. Vanilla",
+      "1 tsp. Baking Soda, dissolved in 2 tsp. hot water",
+      "2 cups Flour",
+      "2 cups Oatmeal",
+      "1/2 cup Natural Bran",
+      "1/2 cup Wheat Germ",
+      "2 cups Sunflower Seeds",
+      "1 cup Chocolate Chips",
+      "1 cup Raisins",
+      "1 cup Coconut",
+      "1/2 cup Nuts"
+    ],
+    "instructions": "Cream margarine, brown sugar, and white sugar together. Beat in eggs, vanilla, and baking soda dissolved in hot water. Mix in flour and salt, then stir in oatmeal, natural bran, wheat germ, sunflower seeds, chocolate chips, raisins, coconut, and nuts. Drop by spoonfuls onto an ungreased cookie sheet.\n\nBake at 375°F for 8 to 10 minutes. Makes approximately 100 cookies.\n\nNote: Mixing steps were added from classic similar recipes; the original cookbook entry (Doris Patterson) listed only the baking details.",
+    "snippet": "1 cup Margarine, 1 1/4 cups Brown Sugar, 1 1/4 cups White Sugar, 2 tsp. Salt, and 12 more ingredients..."
   },
   {
     "id": "sweet-and-sour-meatballs",
