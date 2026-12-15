@@ -685,7 +685,7 @@ window.__RECIPES_FALLBACK__ = [
       "1 cup chopped Nuts",
       "Icing Sugar (for rolling)"
     ],
-    "instructions": "Blend butter, sugar and vanilla. Beat in egg. Stir in flour, salt, chocolate chips and chopped nuts. Shape into 1-inch balls and place on an ungreased cookie sheet.\n\nBake at 350°F for 15-20 minutes. Cool slightly (about 20-30 minutes), then roll in icing sugar.\n\nNote: A second handwritten card uses 1/2 cup nuts instead of 1 cup (and omits salt on the other card).",
+    "instructions": "Blend butter, sugar and vanilla. Beat in egg. Stir in flour, salt, chocolate chips and chopped nuts. Shape into 1-inch balls and place on an ungreased cookie sheet.\n\nBake at 350°F for 15-20 minutes. Cool slightly (about 20-30 minutes), then roll in icing sugar.\n\nNote: A second handwritten card uses 1/2 cup nuts (and omits salt). Use 1 cup finely chopped nuts for a classic nutty snowball, or 1/2 to 3/4 cup if coarsely chopped for easier rolling; keep the salt (use 1/4 tsp. if using salted butter). Check for doneness starting around 12–15 minutes (bottoms lightly golden). For a thicker snowy coat, roll once while still warm (~5 minutes out of the oven) and a second time once completely cool.",
     "snippet": "3/4 cup Butter, 1/2 cup Sugar, 2 tsp. Vanilla, 1 Egg, and 5 more ingredients..."
   },
   {
