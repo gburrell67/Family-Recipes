@@ -2686,7 +2686,7 @@ window.__RECIPES_FALLBACK__ = [
       "2 Uncooked Double Pie Crusts (shells and top crusts)",
       "Cream (for brushing top crust)"
     ],
-    "instructions": "It was a custom among the Acadians to serve Tourtieres on Christmas Eve and other festive occasions. Makes 2 pies.\n\nCombine the meat, onion, garlic and spices in a large cast iron or heavy frying pan. Add the boiling water and cook slowly until the meat loses its pink color, stirring constantly.\n\nSpread the meat into two uncooked pie shells and top with pie dough. Seal the edges and puncture the crust. Brush the top crust with cream.\n\nBake in a hot oven (450°F) for 1/2 hour. Serve piping hot or keep in the refrigerator or other cold spot until ready to reheat. These pies acquire more flavour when reheated.",
+    "instructions": "It was custom to serve Tourtieres on Christmas Eve. Makes 2 pies.\n\nCombine the meat, onion, garlic and spices in a large cast iron or heavy frying pan. Add the boiling water and cook slowly until the meat loses its pink color, stirring constantly.\n\nSpread the meat into two uncooked pie shells and top with pie dough. Seal the edges and puncture the crust. Brush the top crust with cream.\n\nBake in a hot oven (450°F) for 1/2 hour. Serve piping hot or keep in the refrigerator or other cold spot until ready to reheat. These pies acquire more flavour when reheated.",
     "snippet": "1 lb. Ground Beef, 1 lb. Ground Pork, 1 small Onion, chopped, 1 clove Garlic, and 7 more ingredients..."
   },
   {
