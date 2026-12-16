@@ -1016,6 +1016,32 @@
     "snippet": "2 cups Brown Sugar, 3/4 cup Butter, 2 Eggs, 3 cups Flour, and 7 more ingredients..."
   },
   {
+    "id": "debbie-s-sugar-cookies",
+    "title": "Debbie's Sugar Cookies",
+    "filename": "Debbie's Sugar Cookies.html",
+    "category": "Cookies",
+    "source": "Debbie",
+    "ingredients": [
+      "--- Sugar Cookie Dough ---",
+      "1 cup Butter (softened)",
+      "1 cup Sugar",
+      "2 Eggs",
+      "1/2 tsp. Vanilla",
+      "1/2 tsp. Baking Soda",
+      "1/2 tsp. Salt",
+      "1 tsp. Baking Powder",
+      "1/2 cup Sour Cream",
+      "3 cups Flour",
+      "--- Cream Cheese Frosting ---",
+      "1/2 cup Butter (softened)",
+      "4 oz. Cream Cheese",
+      "3 1/2 cups Powdered Sugar",
+      "1 tsp. Vanilla"
+    ],
+    "instructions": "Soft Sour Cream Sugar Cookies with Cream Cheese Frosting (makes about 27 cookies).\n\nSugar Cookie Dough: Sift together baking soda, salt, baking powder, and flour; set aside. In a large mixing bowl, cream together butter and sugar and beat for about 3 minutes. Add eggs and vanilla and beat for another 3 minutes. Add flour alternately with sour cream in three additions, beginning and ending with flour. Cover dough with plastic wrap and refrigerate overnight or 8 hours.\n\nCut Out & Bake: Preheat oven to 375°F. Remove chilled dough from the refrigerator, divide in half, and place on a lightly floured surface. Roll out dough 1/4-inch thick and brush off any remaining flour. Cut out with a lightly floured cookie cutter (this is a soft dough and will not hold fine detail — hearts, circles, and simple shapes work best). Carefully place cut cookies on a parchment-lined or ungreased baking sheet. Bake at 375°F for 8-10 minutes, or until edges are barely beginning to turn golden. Cool 5-10 minutes on baking sheet, then transfer to a cooling rack.\n\nCream Cheese Frosting: Beat cream cheese and softened butter together until smooth and creamy. Mix in powdered sugar and vanilla until smooth and well blended (add food coloring if desired). Spread or pipe onto cooled cookies and add sprinkles or sparkling sugars if desired.\n\nNote: Dough is soft, but that's the way it should be. (Originally from Simply So Good: simplysogood.com/sour-cream-sugar-cookies/)",
+    "snippet": "1 cup Butter (softened), 1 cup Sugar, 2 Eggs, 1/2 tsp. Vanilla, and 9 more ingredients..."
+  },
+  {
     "id": "donairs",
     "title": "Donairs",
     "filename": "Donairs.html",
