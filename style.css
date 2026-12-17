@@ -197,6 +197,28 @@ h1 {
   margin-top: 6px;
 }
 
+/* Recipe Photo */
+.recipe-photo {
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+.recipe-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.recipe-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
 /* Headings within Recipe */
 h2, h3 {
   font-family: var(--font-serif);
