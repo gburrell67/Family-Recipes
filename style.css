@@ -222,6 +222,41 @@ h1 {
   font-style: italic;
 }
 
+.recipe-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0 0 28px;
+}
+
+.recipe-photo-grid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.recipe-photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.recipe-photo-grid figcaption {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .recipe-photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Headings within Recipe */
 h2, h3 {
   font-family: var(--font-serif);
