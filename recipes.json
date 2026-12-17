@@ -896,6 +896,23 @@
     "snippet": "1 pkg., 1 Egg, 1/2 cup Sugar, 2 Tbsp. Flour, and 8 more ingredients..."
   },
   {
+    "id": "crema-catalana-catalan-cream",
+    "title": "Crema Catalana (Catalan Cream)",
+    "filename": "Crema Catalana (Catalan Cream).html",
+    "category": "Desserts",
+    "source": "Barcelona Cooking",
+    "ingredients": [
+      "3 Egg Yolks",
+      "1/2 liter Milk",
+      "80 g Sugar (plus extra for caramelizing)",
+      "20 g Corn Starch",
+      "1 stick Cinnamon",
+      "Grated Rind of 1 Lemon"
+    ],
+    "instructions": "Serves 4 (20 mins).\n\n1. In a pot, whisk the egg yolks, sugar, and corn starch until thoroughly blended.\n2. Heat the milk, add the cinnamon stick and grated lemon rind, and bring to the boil over a low heat. Once the milk is heated, pour in the egg yolk mixture and stir constantly.\n3. Bring back to the boil and let the mixture thicken, then remove from the heat immediately. Remove the cinnamon stick and ladle the custard into ramekins or cazuelas.\n4. Allow to cool, then refrigerate. Before serving, sprinkle sugar onto the custard and caramelize with a butane torch. Serve immediately.",
+    "snippet": "3 Egg Yolks, 1/2 liter Milk, 80 g Sugar (plus extra for caramelizing), 20 g Corn Starch, and 2 more ingredients..."
+  },
+  {
     "id": "crushed-pineapple-cake",
     "title": "Crushed Pineapple Cake",
     "filename": "Crushed Pineapple Cake.html",
@@ -1173,6 +1190,26 @@
     ],
     "instructions": "Mix all ingredients thoroughly in a dry container. Store in an airtight jar with a silica gel packet, shaking lightly before each use.\n\n- Total batch weight: 650.7 g (90 servings)\n- Single serving (7.23 g): ~983 mg sodium, ~262 mg potassium, ~60 mg magnesium",
     "snippet": "225.0 g Sodium Chloride, 45.0 g Nu-Salt, 40.5 g Magnesium Malate, 7.2 g Monk Fruit Extract Powder, and 3 more ingredients..."
+  },
+  {
+    "id": "gazpacho-andaluz-andalusian-gazpacho",
+    "title": "Gazpacho Andaluz (Andalusian Gazpacho)",
+    "filename": "Gazpacho Andaluz (Andalusian Gazpacho).html",
+    "category": "Appetizers",
+    "source": "Barcelona Cooking",
+    "ingredients": [
+      "6 Tomatoes",
+      "1/2 Cucumber",
+      "1 Garlic Clove",
+      "1 small Green Pepper",
+      "1/2 Red Pepper",
+      "300 ml Water",
+      "1 slice of Bread",
+      "2 Tbsp. Sherry Vinegar",
+      "2 Tbsp. Olive Oil"
+    ],
+    "instructions": "Serves 4 (15 mins).\n\n1. Firstly grate the tomatoes and cut up all the vegetables.\n2. Set aside about 50 g of the cucumber, green pepper, and red pepper and dice them very finely to garnish the gazpacho.\n3. Soak the bread in the water and the vinegar. In a bowl, mix all the vegetables together, pour in the soaked bread, and blend while adding olive oil to emulsify.\n4. Refrigerate for at least 1 hour. Garnish and serve.",
+    "snippet": "6 Tomatoes, 1/2 Cucumber, 1 Garlic Clove, 1 small Green Pepper, and 5 more ingredients..."
   },
   {
     "id": "ginger-crinkles",
@@ -1977,6 +2014,22 @@
     "snippet": "3/4 cup Sugar, 2 cups Flour, 1 tsp. Baking Powder, 1/2 tsp. Salt, and 11 more ingredients..."
   },
   {
+    "id": "pan-con-tomate-tomato-bread",
+    "title": "Pan con Tomate (Tomato Bread)",
+    "filename": "Pan con Tomate (Tomato Bread).html",
+    "category": "Appetizers",
+    "source": "Barcelona Cooking",
+    "ingredients": [
+      "Slices of Country Bread, toasted",
+      "Ripe Tomatoes",
+      "Extra Virgin Olive Oil",
+      "1 Garlic Clove",
+      "Rock Salt"
+    ],
+    "instructions": "10 mins.\n\n1. Toast the bread until golden brown. Take a garlic clove and cut in half. Swipe over the bread twice (any more and the garlic will be overpowering).\n2. Cut a ripe tomato in half and rub over the toast. The bread will take on a rich red colour.\n3. Drizzle with a good-quality extra-virgin olive oil. Season generously with rock salt.",
+    "snippet": "Slices of Country Bread, toasted, Ripe Tomatoes, Extra Virgin Olive Oil, 1 Garlic Clove, and 1 more ingredient..."
+  },
+  {
     "id": "pavlova",
     "title": "Pavlova",
     "filename": "Pavlova.html",
@@ -2732,6 +2785,22 @@
     ],
     "instructions": "Preheat oven to 425F.\nSift together flour, baking powder, and salt.\nCut in shortening finely with a pastry blender or two knives.\nAdd milk and stir with a fork to make a soft dough.\nTurn dough onto a lightly floured surface and knead gently 8 to 10 times.\nRoll or pat to desired thickness.\nCut with a floured 1 3/4-inch cookie cutter.\nPlace biscuits on an ungreased baking sheet, close together for soft-sided biscuits or about 1 inch apart for crusty-sided biscuits.\nBake in preheated 425F oven for 12 to 15 minutes.\nMakes 20 biscuits.",
     "snippet": "2 cups all purpose flour, 4 teaspoons baking powder, 1 teaspoon salt, 1/2 cup shortening, and 1 more ingredient..."
+  },
+  {
+    "id": "tortilla-espanola-spanish-omelette",
+    "title": "Tortilla Española (Spanish Omelette)",
+    "filename": "Tortilla Española (Spanish Omelette).html",
+    "category": "Main Dishes",
+    "source": "Barcelona Cooking",
+    "ingredients": [
+      "4 medium Potatoes",
+      "4 Eggs",
+      "1 Onion",
+      "Salt",
+      "Olive Oil"
+    ],
+    "instructions": "Serves 4 (35 mins).\n\n1. Peel and rinse the potatoes. Cut them in halves and dice them thinly. Peel and cut the onion.\n2. Fry the potatoes on a low heat for 10 minutes. Add the onions and fry all together for 10 minutes more. Drain them and set aside.\n3. Beat the eggs in a separate bowl, mix them with the drained potatoes and onions, and season with salt.\n4. Pour the mixture into a heated pan and cook for 2-3 minutes. Flip it over with a plate and cook for 2 minutes more. Flip again and serve.",
+    "snippet": "4 medium Potatoes, 4 Eggs, 1 Onion, Salt, and 1 more ingredient..."
   },
   {
     "id": "tourtieres",
