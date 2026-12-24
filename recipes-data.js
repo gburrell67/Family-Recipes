@@ -341,6 +341,25 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "1 cup Fresh Blueberries, 1 can Sweetened Condensed Milk, 1/4 cup Lemon Juice, 1 Baked Pie Shell or Tart Shells, and 1 more ingredient..."
   },
   {
+    "id": "blueberry-hill-muffins",
+    "title": "Blueberry Hill Muffins",
+    "filename": "Blueberry Hill Muffins.html",
+    "category": "Muffins",
+    "source": "Mum",
+    "ingredients": [
+      "1 Egg (beaten)",
+      "3/4 cup Brown Sugar",
+      "1/2 cup Milk",
+      "1 Tbsp. Melted Butter",
+      "1 1/2 cups Flour",
+      "1 Tbsp. Baking Powder",
+      "1/4 tsp. Salt",
+      "1/2 cup Blueberries"
+    ],
+    "instructions": "Heat oven to 425°F and grease a muffin tin (or line with paper cups). Whisk together the flour, baking powder, and salt in a bowl.\n\nIn another bowl, combine the beaten egg, brown sugar, milk, and melted butter. Add the dry ingredients and stir just until moistened, then gently fold in the blueberries.\n\nSpoon into muffin cups and bake at 425°F for about 15–20 minutes, until golden and a toothpick inserted in the center comes out clean.\n\nNote: Mixing steps and bake time were added from classic similar muffin recipes; the original handwritten page listed only the ingredients and \"Bake 425°\".",
+    "snippet": "1 Egg (beaten), 3/4 cup Brown Sugar, 1/2 cup Milk, 1 Tbsp. Melted Butter, and 4 more ingredients..."
+  },
+  {
     "id": "blueberry-tea-cake",
     "title": "Blueberry Tea Cake",
     "filename": "Blueberry Tea Cake.html",
@@ -507,7 +526,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Canadian Style Tea Biscuits",
     "filename": "Canadian Style Tea Biscuits.html",
     "category": "Baking",
-    "source": "Handwritten Note",
+    "source": "Mum",
     "ingredients": [
       "2 cups flour",
       "4 tsp baking powder",
@@ -1684,7 +1703,7 @@ window.__RECIPES_FALLBACK__ = [
       "--- Filling ---",
       "1 cup Sugar",
       "3 Eggs",
-      "2 tsp. Almond Extract",
+      "2 tsp. Almond Extract (or substitute vanilla)",
       "1 1/2 lbs. Cream Cheese",
       "3 squares Semi-Sweet Chocolate (melted)",
       "--- Glaze ---",
@@ -2326,6 +2345,20 @@ window.__RECIPES_FALLBACK__ = [
     "snippet": "4 cups Flour, 1/4 cup Sugar, 1 pkg. Quick Rising Yeast, 1 3/4 tsp. Cinnamon, and 10 more ingredients..."
   },
   {
+    "id": "raspberry-concentrate",
+    "title": "Raspberry Concentrate",
+    "filename": "Raspberry Concentrate.html",
+    "category": "Beverages",
+    "source": "Mum",
+    "ingredients": [
+      "4 quarts Raspberries",
+      "4 cups Vinegar",
+      "Sugar (3/4 to 1 cup per cup of strained liquid)"
+    ],
+    "instructions": "Wash and hull the raspberries. Cover with the vinegar and let stand in a cool, dark place for 2 days.\n\nStrain through a double layer of cheesecloth. Measure the strained liquid and add 3/4 to 1 cup sugar for each cup of liquid.\n\nPlace in a heavy pot and boil for 15 minutes.\n\nTo serve: Mix 1 part concentrate to 3 parts water.",
+    "snippet": "4 quarts Raspberries, 4 cups Vinegar, Sugar (3/4 to 1 cup per cup of strained liquid)"
+  },
+  {
     "id": "rhubarb-cocktail",
     "title": "Rhubarb Cocktail",
     "filename": "Rhubarb Cocktail.html",
@@ -2334,12 +2367,12 @@ window.__RECIPES_FALLBACK__ = [
     "ingredients": [
       "4 cups Rhubarb (chopped)",
       "6 cups Water",
-      "1 cup Sugar",
+      "1 to 1 1/2 cups Sugar",
       "1/4 cup Orange Juice",
       "1/4 cup Lemon Juice"
     ],
     "instructions": "Combine chopped rhubarb and water in a pot; bring to a boil and cook until rhubarb is soft and tender.\n\nStrain through a fine sieve or cheesecloth.\n\nStir in sugar, orange juice, and lemon juice while warm until sugar is dissolved.\n\nChill thoroughly in refrigerator and serve over ice.",
-    "snippet": "4 cups Rhubarb, 6 cups Water, 1 cup Sugar, 1/4 cup Orange Juice, and 1 more ingredient..."
+    "snippet": "4 cups Rhubarb (chopped), 6 cups Water, 1 to 1 1/2 cups Sugar, 1/4 cup Orange Juice, and 1 more ingredient..."
   },
   {
     "id": "rhubarb-custard-pie",
@@ -2779,7 +2812,7 @@ window.__RECIPES_FALLBACK__ = [
     "title": "Tea Biscuits",
     "filename": "Tea Biscuits.html",
     "category": "Baking",
-    "source": "Printed Cookbook",
+    "source": "Traditional Recipe",
     "ingredients": [
       "2 cups all purpose flour",
       "4 teaspoons baking powder",
@@ -2787,7 +2820,7 @@ window.__RECIPES_FALLBACK__ = [
       "1/2 cup shortening",
       "1 cup milk"
     ],
-    "instructions": "Makes about 20 biscuits.\n\nHeat the oven to 425°F. Whisk the flour, baking powder, and salt together, then cut in the shortening with a pastry blender or two knives until crumbly. Stir in the milk with a fork just to form a soft dough.\n\nTurn out onto a lightly floured board and knead gently 8–10 times. Roll or pat out to your preferred thickness and stamp out rounds with a floured 1 3/4-inch cutter. Place close together on an ungreased pan for soft sides, or 1 inch apart for crisper edges. Bake 12–15 minutes until lightly golden.\n\nSource: Adapted from a classic printed cookbook",
+    "instructions": "Makes about 20 biscuits.\n\nHeat the oven to 425°F. Whisk the flour, baking powder, and salt together, then cut in the shortening with a pastry blender or two knives until crumbly. Stir in the milk with a fork just to form a soft dough.\n\nTurn out onto a lightly floured board and knead gently 8–10 times. Roll or pat out to your preferred thickness and stamp out rounds with a floured 1 3/4-inch cutter. Place close together on an ungreased pan for soft sides, or 1 inch apart for crisper edges. Bake 12–15 minutes until lightly golden.\n\nSource: Traditional recipe",
     "snippet": "2 cups all purpose flour, 4 teaspoons baking powder, 1 teaspoon salt, 1/2 cup shortening, and 1 more ingredient..."
   },
   {
